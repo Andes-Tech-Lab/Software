@@ -839,6 +839,21 @@ actual. Resolver antes de empezar la Prioridad 1.
 | 12 | Enlaces de soluciones | Llevan al formulario de contacto con la solución preseleccionada. |
 | 13 | Calendario | Dominio y analítica se adelantan. |
 
+### ParkWash Manager (14 de noviembre de 2026)
+
+- Competidor directo de referencia: carwash.pe (US$ 15/mes o US$ 99/año,
+  14 días gratis).
+- Estado: en desarrollo, sin clientes reales todavía → etiqueta
+  "En desarrollo · Acceso anticipado". No usar testimonios ni cifras.
+- Precio: S/ 400 al año (≈ S/ 33/mes). Prueba gratis: 15 días.
+- Funciones confirmadas: caja y cobros, tickets por WhatsApp o impresos,
+  comisiones de lavadores y control de personal.
+- No confirmado (no publicar aún): cochera / entrada y salida de
+  vehículos / historial por placa.
+- Registro: https://www.admintienda.store/ (al ingresar por primera vez
+  se elige el sistema).
+- Página: `/productos/parkwash/`.
+
 ### Contenido y mensajes
 
 - [ ] **H1 definitivo:** ¿"Tu socio tecnológico para crecer." (§3) o
