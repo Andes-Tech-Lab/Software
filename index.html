@@ -4,762 +4,787 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- ===== SEO META TAGS ===== -->
-  <title>Andes Tech Lab — Apps, Plataformas Web y Transformación Digital en Perú</title>
-  <meta name="description" content="Andes Tech Lab — Creamos apps móviles, sistemas de gestión y plataformas web para emprendimientos y empresas peruanas. Lima, Perú." />
-  <meta name="keywords" content="desarrollo de apps Peru, aplicaciones móviles Lima, transformación digital Peru, software para restaurantes, sistema para tiendas, turismo digital Peru, React Native Peru, plataforma web Peru" />
+  <!-- ===== SEO ===== -->
+  <title>Andes Tech Lab | Software, ERP, CRM e IA en Perú</title>
+  <meta name="description" content="Desarrollo de software a medida, sistemas ERP y CRM, aplicaciones web y móviles, automatización e IA para empresas en Perú." />
   <meta name="author" content="Andes Tech Lab" />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://andestechlab.com/" />
+  <meta name="theme-color" content="#171512" />
 
-  <!-- Open Graph -->
+  <!--
+    URL CANÓNICA
+    Hoy el sitio vive en GitHub Pages. Cuando se conecte el dominio propio,
+    reemplazar SITE_URL en: canonical, og:url y "url" del Schema.org.
+    Ejemplo futuro: https://andestechlab.com/
+  -->
+  <link rel="canonical" href="https://andes-tech-lab.github.io/Software/" />
+
+  <!-- Open Graph (sin imagen por ahora: agregar og:image cuando exista og-image.jpg 1200×630) -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://andestechlab.com/" />
-  <meta property="og:title" content="Andes Tech Lab — Tecnología para Emprendimientos Peruanos" />
-  <meta property="og:description" content="Apps móviles, sistemas de gestión y transformación digital para emprendimientos y empresas en Perú. Con sede en Lima." />
-  <meta property="og:image" content="https://andestechlab.com/og-image.jpg" />
+  <meta property="og:url" content="https://andes-tech-lab.github.io/Software/" />
+  <meta property="og:title" content="Andes Tech Lab | Software, ERP, CRM e IA en Perú" />
+  <meta property="og:description" content="Tu socio tecnológico para crecer. Software empresarial, aplicaciones web y móviles, automatización e inteligencia artificial para empresas en Perú." />
   <meta property="og:locale" content="es_PE" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Andes Tech Lab | Software, ERP, CRM e IA en Perú" />
+  <meta name="twitter:description" content="Software empresarial, aplicaciones web y móviles, automatización e IA para empresas en Perú." />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Andes Tech Lab — Tecnología para Emprendimientos Peruanos" />
-  <meta name="twitter:description" content="Apps móviles, sistemas de gestión y transformación digital para emprendimientos y empresas en Perú." />
-
-  <!-- Schema.org -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Andes Tech Lab",
-    
-    "url": "https://andestechlab.com",
-    "description": "Empresa de desarrollo de software y transformación digital para emprendimientos peruanos.",
+    "url": "https://andes-tech-lab.github.io/Software/",
+    "description": "Socio tecnológico para la transformación digital de empresas en Perú: software a medida, ERP, CRM, aplicaciones, automatización e inteligencia artificial.",
     "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" },
-    "contactPoint": { "@type": "ContactPoint", "telephone": "+51-921-451-334", "contactType": "customer service", "availableLanguage": "Spanish" },
+    "areaServed": "PE",
+    "contactPoint": { "@type": "ContactPoint", "telephone": "+51-921-451-334", "contactType": "sales", "availableLanguage": "Spanish" },
     "sameAs": ["https://www.linkedin.com/company/andestechlab"]
   }
   </script>
 
-  <!-- Favicons -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E1814'/%3E%3Cpath d='M32 8 L12 28 L22 28 L18 56 L32 36 L42 36 L46 56 L42 28 L52 28Z' fill='%23C9A84C'/%3E%3Cpath d='M26 20 L32 12 L38 20' stroke='%23C75240' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
-  <link rel="icon" type="image/png" sizes="32x32" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E1814'/%3E%3Cpath d='M32 8 L12 28 L22 28 L18 56 L32 36 L42 36 L46 56 L42 28 L52 28Z' fill='%23C9A84C'/%3E%3Cpath d='M26 20 L32 12 L38 20' stroke='%23C75240' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
-  
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23171512'/%3E%3Cpath d='M32 8 L12 28 L22 28 L18 56 L32 36 L42 36 L46 56 L42 28 L52 28Z' fill='%23C7A64A'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://res.cloudinary.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+
+  <script>document.documentElement.classList.add('js');</script>
 
   <style>
+    /* ===== TOKENS (documento maestro §4) ===== */
     :root {
-      --gold: #C9A84C; --gold-light: #E8C96A; --earth: #8B5E3C; --earth-light: #A0703F;
-      --stone: #302822; --cream: #F5EFE0; --cream-dark: #E8DCC8;
-      --inca-red: #C75240; --inca-red-light: #D4685A;
-      --sky: #3A7CA5; --sky-light: #6BAED6; --sky-bright: #4A9ECC;
-      --green: #2D9B6F; --green-light: #3DBF89;
-      --dark: #1E1814; --mid: #3D2E22;
+      --color-bg: #171512;
+      --color-surface: #211D18;
+      --color-surface-elevated: #2A241D;
+      --color-gold: #C7A64A;
+      --color-gold-light: #D8BC70;
+      --color-cream: #F3EFE5;
+      --color-text: #D5CEC1;
+      --color-muted: #A79E90;
+      --color-border: #40372B;
+      --color-success: #4CBB78;
+      --color-whatsapp: #25D366;   /* verde oficial, solo para WhatsApp */
+
+      --font-heading: 'Sora', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+      --font-accent: 'Cormorant Garamond', Georgia, serif;
+
+      --gutter: clamp(1rem, 5vw, 4rem);
+      --radius: 6px;
     }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { background: var(--dark); color: var(--cream); font-family: 'Space Mono', monospace; overflow-x: hidden; }
-    body::before {
-      content: ''; position: fixed; inset: 0;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
-      pointer-events: none; z-index: 9999; opacity: 0.58;
-    }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); font-size: 1rem; line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--color-gold); color: var(--color-bg); padding: 0.6rem 1rem; z-index: 1000; }
+    .skip-link:focus { left: 1rem; top: 1rem; }
 
-    /* BUTTONS */
-    .btn-primary { background: var(--gold); color: var(--dark); border: none; padding: 0.9rem 2rem; font-family: 'Space Mono', monospace; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; cursor: pointer; text-decoration: none; transition: background 0.25s, transform 0.2s; display: inline-flex; align-items: center; gap: 0.5rem; }
-    .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
-    .btn-outline { background: transparent; color: var(--cream); border: 1px solid rgba(245,239,224,0.3); padding: 0.9rem 2rem; font-family: 'Space Mono', monospace; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; cursor: pointer; text-decoration: none; transition: border-color 0.25s, color 0.25s, transform 0.2s; display: inline-flex; align-items: center; gap: 0.5rem; }
-    .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
-    .btn-wsp { background: #25D366; color: #fff; border: none; padding: 0.9rem 2rem; font-family: 'Space Mono', monospace; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; text-decoration: none; transition: background 0.25s, transform 0.2s; display: inline-flex; align-items: center; gap: 0.6rem; }
-    .btn-wsp:hover { background: #1ebe5d; transform: translateY(-2px); }
+    /* ===== TIPOGRAFÍA ===== */
+    h1, h2, h3 { font-family: var(--font-heading); color: var(--color-cream); line-height: 1.12; }
+    h1 { font-weight: 700; font-size: clamp(2.2rem, 4.6vw, 4rem); letter-spacing: -0.025em; }
+    h2 { font-weight: 600; font-size: clamp(1.75rem, 3.2vw, 2.75rem); letter-spacing: -0.02em; max-width: 22ch; }
+    h3 { font-weight: 600; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .accent { font-family: var(--font-accent); font-style: italic; font-weight: 600; color: var(--color-gold); letter-spacing: 0; }
+    h2 .accent { font-size: 1.08em; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-gold); display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; }
+    .eyebrow::before { content: ''; width: 2rem; height: 1px; background: currentColor; opacity: 0.6; }
+    .lead { font-size: clamp(1rem, 1.3vw, 1.125rem); color: var(--color-text); max-width: 60ch; margin-top: 1.25rem; }
 
-    /* WSP FLOAT */
-    .wsp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 200; width: 56px; height: 56px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; animation: wspPulse 2.5s ease-in-out infinite; }
-    .wsp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.6); }
+    /* ===== BOTONES ===== */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; padding: 0.85rem 1.5rem; border-radius: var(--radius); font-family: var(--font-body); font-weight: 600; font-size: 0.95rem; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.2s; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--color-gold); color: var(--color-bg); }
+    .btn-primary:hover { background: var(--color-gold-light); }
+    .btn-outline { background: transparent; color: var(--color-cream); border-color: var(--color-border); }
+    .btn-outline:hover { border-color: var(--color-gold); color: var(--color-gold); }
+    .btn-wsp { background: var(--color-whatsapp); color: #0B2414; }
+    .btn-wsp:hover { background: #3ee07a; }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .link-arrow { font-weight: 600; font-size: 0.9rem; color: var(--color-gold); text-decoration: none; display: inline-flex; gap: 0.35rem; align-items: center; }
+    .link-arrow:hover { color: var(--color-gold-light); text-decoration: underline; text-underline-offset: 4px; }
+
+    /* ===== WHATSAPP FLOTANTE ===== */
+    .wsp-float { position: fixed; bottom: 1.25rem; right: 1.25rem; z-index: 200; width: 54px; height: 54px; border-radius: 50%; background: var(--color-whatsapp); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,0.35); transition: transform 0.2s; }
+    .wsp-float:hover { transform: scale(1.06); }
     .wsp-float svg { width: 28px; height: 28px; }
-    @keyframes wspPulse { 0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); } 50% { box-shadow: 0 4px 32px rgba(37,211,102,0.7); } }
 
-    /* NAV */
-    nav { position: fixed; top: 0; width: 100%; z-index: 100; padding: 1.5rem 3rem; display: flex; justify-content: space-between; align-items: center; background: linear-gradient(to bottom, rgba(26,20,16,0.97) 0%, transparent 100%); backdrop-filter: blur(6px); }
-    .nav-logo { display: flex; flex-direction: column; line-height: 1; }
-    .nav-logo .main-name { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.1rem; letter-spacing: 0.12em; color: var(--gold); text-transform: uppercase; }
-    .nav-logo .sub-name { font-family: 'Space Mono', monospace; font-size: 0.65rem; letter-spacing: 0.2em; color: var(--cream-dark); opacity: 0.7; text-transform: uppercase; margin-top: 2px; }
+    /* ===== NAV ===== */
+    .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(23,21,18,0.88); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(64,55,43,0.6); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 0.9rem var(--gutter); max-width: 1280px; margin: 0 auto; }
+    .nav-logo { font-family: var(--font-heading); font-weight: 700; font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-gold); text-decoration: none; white-space: nowrap; }
     .nav-links { display: flex; gap: 2rem; list-style: none; }
-    .nav-links a { color: var(--cream); text-decoration: none; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.7; transition: opacity 0.2s, color 0.2s; }
-    .nav-links a:hover { opacity: 1; color: var(--gold); }
+    .nav-links a { color: var(--color-text); text-decoration: none; font-size: 0.92rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--color-gold); }
+    .nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .nav-cta { padding: 0.6rem 1.2rem; font-size: 0.9rem; }
+    .nav-toggle { display: none; background: none; border: 1px solid var(--color-border); border-radius: var(--radius); color: var(--color-cream); width: 42px; height: 42px; cursor: pointer; align-items: center; justify-content: center; }
+    .nav-toggle svg { width: 20px; height: 20px; }
 
-    /* HERO */
-    .hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; position: relative; overflow: hidden; }
-    .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(201,168,76,0.08) 0%, transparent 60%), radial-gradient(ellipse 40% 40% at 50% 70%, rgba(199,82,64,0.04) 0%, transparent 50%), radial-gradient(ellipse 50% 80% at 20% 80%, rgba(58,124,165,0.06) 0%, transparent 50%); }
-    .hero-geo { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 700px; height: 700px; opacity: 0.03; pointer-events: none; }
-    .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 8rem 4rem 4rem 4rem; position: relative; z-index: 2; }
-    .hero-eyebrow { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 2rem; animation: fadeUp 0.8s ease forwards; opacity: 0; animation-delay: 0.2s; }
-    .hero-eyebrow .line { width: 2.5rem; height: 1px; background: var(--gold); }
-    .hero-eyebrow span { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
-    h1 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(2.8rem, 5vw, 5.2rem); line-height: 0.95; letter-spacing: -0.02em; text-transform: uppercase; animation: fadeUp 0.8s ease forwards; opacity: 0; animation-delay: 0.4s; }
-    h1 .accent { color: var(--gold); font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; font-size: 1.1em; display: block; }
-    .hero-value { margin-top: 1.5rem; font-family: 'Syne', sans-serif; font-size: clamp(0.85rem, 1.1vw, 1rem); font-weight: 600; line-height: 1.6; color: var(--cream); max-width: 42ch; animation: fadeUp 0.8s ease forwards; opacity: 0; animation-delay: 0.55s; }
-    .hero-desc { margin-top: 0.8rem; font-size: 0.8rem; line-height: 1.8; color: var(--cream-dark); opacity: 0.7; max-width: 42ch; animation: fadeUp 0.8s ease forwards; opacity: 0; animation-delay: 0.65s; }
-    .hero-cta-group { display: flex; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap; animation: fadeUp 0.8s ease forwards; opacity: 0; animation-delay: 0.8s; }
-    .hero-right { display: flex; align-items: center; justify-content: center; position: relative; z-index: 2; padding: 8rem 4rem 4rem 2rem; }
-    .hero-visual { width: 100%; max-width: 480px; animation: fadeIn 1.2s ease forwards; opacity: 0; animation-delay: 0.5s; }
-    .hero-stats { position: absolute; bottom: 3rem; left: 4rem; display: flex; gap: 3rem; z-index: 2; animation: fadeUp 0.8s ease forwards; opacity: 0; animation-delay: 1s; }
-    .stat { display: flex; flex-direction: column; gap: 0.2rem; }
-    .stat-num { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.8rem; color: var(--gold); line-height: 1; }
-    .stat-label { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--cream-dark); opacity: 0.5; }
-    .scroll-indicator { position: absolute; bottom: 3rem; right: 4rem; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.4; }
-    .scroll-indicator span { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; writing-mode: vertical-rl; }
-    .scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, transparent, var(--cream)); animation: scrollPulse 2s ease-in-out infinite; }
+    /* ===== LAYOUT ===== */
+    section { padding: clamp(4.5rem, 9vw, 7.5rem) var(--gutter); }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-alt { background: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); }
+    .section-head { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+    .card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.75rem; transition: border-color 0.25s, background 0.25s; }
+    .section-alt .card { background: var(--color-bg); }
+    .card:hover { border-color: rgba(199,166,74,0.55); }
+    .card p { color: var(--color-text); font-size: 0.95rem; }
+    .num { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.12em; color: var(--color-gold); }
 
-    /* SECTION COMMON */
-    section { padding: 7rem 4rem; position: relative; }
-    .section-label { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.5rem; }
-    .section-label .num { font-size: 0.75rem; letter-spacing: 0.2em; color: var(--sky-bright); }
-    .section-label .divider { width: 2rem; height: 1px; background: var(--gold); opacity: 0.5; }
-    .section-label .title-sm { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cream); opacity: 0.4; }
-    h2 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(2rem, 3.5vw, 3.5rem); line-height: 1.05; letter-spacing: -0.01em; }
-    h2 em { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; color: var(--gold); }
+    /* ===== HERO ===== */
+    .hero { min-height: 100vh; padding-top: clamp(7rem, 12vw, 9rem); display: flex; align-items: center; background: radial-gradient(ellipse 70% 60% at 75% 45%, rgba(199,166,74,0.08) 0%, transparent 65%); }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+    .hero-highlight { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: clamp(1.3rem, 2.1vw, 1.7rem); line-height: 1.35; color: var(--color-gold); margin-top: 1.25rem; max-width: 34ch; }
+    .hero-ctas { display: flex; gap: 0.85rem; flex-wrap: wrap; margin-top: 2rem; }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); margin-top: 2.75rem; padding-top: 1.75rem; border-top: 1px solid var(--color-border); }
+    .stat-num { font-family: var(--font-heading); font-weight: 700; font-size: 1.6rem; color: var(--color-cream); line-height: 1; }
+    .stat-label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); margin-top: 0.45rem; }
 
-    /* FOR WHOM */
-    .forwhom { background: var(--stone); }
-    .forwhom-intro { font-size: 0.85rem; line-height: 1.9; color: var(--cream-dark); opacity: 0.75; max-width: 55ch; margin-top: 1.5rem; }
-    .forwhom-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; margin-top: 4rem; }
-    .forwhom-card { border: 1px solid rgba(139,94,60,0.25); padding: 2rem 1.5rem; text-align: center; transition: border-color 0.3s, background 0.3s, transform 0.3s; }
-    .forwhom-card:hover { border-color: var(--inca-red); background: rgba(199,82,64,0.05); transform: translateY(-4px); }
-    .forwhom-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
-    .forwhom-card h3 { font-family: 'Syne', sans-serif; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.6rem; }
-    .forwhom-card p { font-size: 0.8rem; line-height: 1.7; color: var(--cream-dark); opacity: 0.65; }
+    .hero-visual { position: relative; aspect-ratio: 5 / 4; }
+    .screen { position: absolute; border-radius: 10px; overflow: hidden; border: 1px solid var(--color-border); background: var(--color-surface); box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+    .screen-bar { height: 26px; display: flex; align-items: center; gap: 6px; padding: 0 10px; background: var(--color-surface-elevated); border-bottom: 1px solid var(--color-border); }
+    .screen-bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--color-border); }
+    .screen img { width: 100%; height: calc(100% - 26px); object-fit: cover; object-position: top left; }
+    .screen-main { inset: 0 12% 18% 0; }
+    .screen-secondary { width: 46%; height: 58%; right: 0; bottom: 0; }
+    .screen-tag { position: absolute; left: 12px; bottom: 12px; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(23,21,18,0.85); color: var(--color-cream); padding: 0.3rem 0.6rem; border-radius: 4px; border: 1px solid var(--color-border); }
 
-    /* ABOUT */
-    .about { background: var(--mid); display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
-    .about-text p { font-size: 0.85rem; line-height: 2; color: var(--cream-dark); opacity: 0.8; margin-top: 1.5rem; }
-    .about-pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
-    .pillar { border: 1px solid rgba(139,94,60,0.25); padding: 1.5rem; position: relative; transition: border-color 0.3s, transform 0.3s; }
-    .pillar:hover { border-color: var(--inca-red); transform: translateY(-3px); }
-    .pillar::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--inca-red); opacity: 0; transition: opacity 0.3s; }
-    .pillar:hover::before { opacity: 1; }
-    .pillar-icon { font-size: 1.5rem; margin-bottom: 0.8rem; }
-    .pillar h3 { font-family: 'Syne', sans-serif; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; }
-    .pillar p { font-size: 0.8rem; line-height: 1.7; color: var(--cream-dark); opacity: 0.7; }
-    .location-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.25); padding: 0.6rem 1.2rem; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; }
-    .tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2rem; }
-    .tag { background: rgba(58,124,165,0.06); border: 1px solid rgba(58,124,165,0.18); padding: 0.4rem 0.8rem; font-size: 0.7rem; letter-spacing: 0.12em; color: var(--cream-dark); opacity: 0.75; transition: background 0.2s, opacity 0.2s, border-color 0.2s, color 0.2s; }
-    .tag:hover { background: rgba(58,124,165,0.12); opacity: 1; color: var(--sky-bright); border-color: var(--sky-bright); }
+    /* ===== CONFIANZA ===== */
+    .trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+    .trust-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .trust-list .card h3 { font-size: 1rem; margin-top: 0.6rem; }
+    .stack { margin-top: 2.5rem; }
+    .stack-title { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.8rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .tag { font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-text); border: 1px solid var(--color-border); border-radius: 4px; padding: 0.3rem 0.65rem; }
 
-    /* PRODUCTS */
-    .products { background: var(--dark); }
-    .products-header { max-width: 600px; margin-bottom: 5rem; }
-    .products-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
-    .product-card { position: relative; overflow: hidden; background: var(--mid); padding: 3rem; transition: transform 0.4s cubic-bezier(0.16,1,0.3,1); min-height: 520px; display: flex; flex-direction: column; }
-    .product-card:hover { transform: scale(1.005); }
-    .product-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg,var(--gold),var(--inca-red),var(--sky-bright)); transform: scaleX(0); transform-origin: left; transition: transform 0.4s ease; }
-    .product-card:hover::before { transform: scaleX(1); }
-    .product-label { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
-    .product-card h3 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.6rem; letter-spacing: -0.01em; margin-bottom: 0.8rem; }
-    .product-card .product-tagline { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 1rem; color: var(--gold); opacity: 0.8; margin-bottom: 1.5rem; }
-    .product-card p { font-size: 0.85rem; line-height: 1.9; color: var(--cream-dark); opacity: 0.75; margin-bottom: 2rem; }
-    .image-placeholder { flex: 1; background: rgba(139,94,60,0.06); border: 2px dashed rgba(139,94,60,0.3); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.8rem; min-height: 220px; transition: border-color 0.3s; position: relative; overflow: hidden; }
-    .image-placeholder::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center,rgba(139,94,60,0.06) 0%,transparent 70%); }
-    .image-placeholder:hover { border-color: var(--earth-light); }
-    .placeholder-icon { width: 48px; height: 48px; opacity: 0.5; }
-    .placeholder-text { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); opacity: 0.5; text-align: center; }
-    .placeholder-hint { font-size: 0.7rem; letter-spacing: 0.1em; color: var(--cream-dark); opacity: 0.5; text-align: center; }
-    .product-image { flex: 1; min-height: 220px; overflow: hidden; border: 1px solid rgba(139,94,60,0.2); position: relative; display: flex; }
-    .product-image img { width: 100%; object-fit: cover; display: block; transition: transform 0.4s ease, opacity 0.4s ease; opacity: 0.9; min-height: 220px; }
-    .product-card:hover .product-image img { transform: scale(1.03); opacity: 1; }
-    .product-link { margin-top: 1.5rem; width: fit-content; }
-    .product-features { display: flex; gap: 1.5rem; margin-top: 1.5rem; flex-wrap: wrap; }
-    .feature { display: flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; color: var(--cream-dark); opacity: 0.5; letter-spacing: 0.1em; }
-    .feature::before { content: '◆'; color: var(--gold); font-size: 0.4rem; opacity: 0.8; }
+    /* ===== SOLUCIONES ===== */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .solution { display: flex; flex-direction: column; gap: 0.75rem; }
+    .solution h3 { margin-top: 0.25rem; }
+    .caps { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.25rem; }
+    .caps span { font-size: 0.8rem; color: var(--color-muted); background: var(--color-surface-elevated); border-radius: 4px; padding: 0.2rem 0.55rem; }
+    .section-alt .caps span { background: var(--color-surface); }
+    .solution .link-arrow { margin-top: auto; padding-top: 0.75rem; }
 
-    /* Active/Beta status badges */
-    .feature.active::before { color: var(--green); }
-    .feature.active { color: var(--green-light); opacity: 0.85; }
-    .feature.beta { color: var(--sky-bright); opacity: 0.85; }
-    .feature.beta::before { color: var(--sky-bright); }
+    /* ===== INDUSTRIAS ===== */
+    .industries { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
+    .industry h3 { font-size: 1rem; margin: 0.5rem 0 0.4rem; }
+    .industry p { font-size: 0.9rem; }
 
-    /* LinkedIn specific button */
-    .btn-linkedin {
-      background: var(--sky); color: #fff; border: none;
-      padding: 0.9rem 2rem; font-family: 'Space Mono', monospace;
-      font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
-      cursor: pointer; text-decoration: none;
-      transition: background 0.25s, transform 0.2s;
-      display: inline-flex; align-items: center; gap: 0.6rem;
+    /* ===== PROYECTOS ===== */
+    .plans-note { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 1.5rem; font-size: 0.95rem; color: var(--color-cream); border: 1px solid rgba(199,166,74,0.4); background: rgba(199,166,74,0.07); border-radius: var(--radius); padding: 0.65rem 1rem; }
+    .plans-note strong { color: var(--color-gold); font-weight: 600; }
+    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .project { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+    .project-media { aspect-ratio: 16 / 9; background: var(--color-surface-elevated); border-bottom: 1px solid var(--color-border); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .project-media img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .project-media .no-img { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-muted); }
+    .project-body { padding: 1.75rem; display: flex; flex-direction: column; gap: 0.8rem; flex: 1; }
+    .project-meta { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    .project-cat { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-muted); }
+    .status { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 999px; padding: 0.2rem 0.65rem; border: 1px solid; white-space: nowrap; }
+    .status-live { color: var(--color-success); border-color: rgba(76,187,120,0.45); }
+    .status-dev { color: var(--color-gold-light); border-color: rgba(216,188,112,0.45); }
+    .project h3 { font-size: 1.4rem; }
+    .project-tagline { font-family: var(--font-accent); font-style: italic; font-size: 1.15rem; color: var(--color-gold); line-height: 1.3; }
+    .features { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; list-style: none; font-size: 0.85rem; color: var(--color-muted); }
+    .features li::before { content: '◆ '; color: var(--color-gold); font-size: 0.55rem; vertical-align: middle; }
+    .project-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: auto; padding-top: 0.5rem; }
+    .project-actions .btn { padding: 0.7rem 1.15rem; font-size: 0.88rem; }
+
+    /* ===== METODOLOGÍA ===== */
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; list-style: none; counter-reset: step; }
+    .step { position: relative; padding-top: 1.25rem; border-top: 2px solid var(--color-border); }
+    .step::before { counter-increment: step; content: '0' counter(step); position: absolute; top: -0.85rem; left: 0; font-family: var(--font-mono); font-size: 0.78rem; color: var(--color-gold); background: var(--color-bg); padding-right: 0.6rem; }
+    .section-alt .step::before { background: var(--color-surface); }
+    .step h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .step p { font-size: 0.92rem; }
+
+    /* ===== ESTUDIOS CONTABLES (banda compacta) ===== */
+    .vertical-band { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: center; background: var(--color-surface-elevated); border: 1px solid var(--color-border); border-radius: var(--radius); padding: clamp(1.75rem, 4vw, 2.75rem); }
+    .vertical-band h2 { font-size: clamp(1.4rem, 2.4vw, 2rem); }
+    .vertical-band ul { list-style: none; display: grid; gap: 0.5rem; font-size: 0.95rem; }
+    .vertical-band li::before { content: '✓ '; color: var(--color-gold); }
+
+    /* ===== NOSOTROS / FUNDADOR ===== */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+    .about-grid p { margin-top: 1rem; max-width: 60ch; }
+    .location { display: inline-flex; gap: 0.5rem; align-items: center; margin-top: 1.5rem; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-gold); border: 1px solid rgba(199,166,74,0.35); border-radius: 4px; padding: 0.45rem 0.8rem; }
+    .founder { display: grid; grid-template-columns: 120px 1fr; gap: 1.5rem; align-items: start; }
+    .founder-photo { width: 120px; height: 120px; border-radius: 50%; background: var(--color-surface-elevated); border: 1px solid var(--color-border); display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 600; font-size: 2rem; color: var(--color-gold); }
+    .founder-name { font-size: 1.4rem; }
+    .founder-role { font-family: var(--font-accent); font-style: italic; font-size: 1.15rem; color: var(--color-gold); margin-top: 0.2rem; }
+    .founder p { font-size: 0.95rem; margin-top: 0.9rem; }
+    .credentials { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-top: 1.25rem; }
+    .credential { font-size: 0.85rem; border-left: 2px solid var(--color-gold); padding: 0.2rem 0 0.2rem 0.7rem; }
+    .credential strong { display: block; font-family: var(--font-mono); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); }
+    .founder-links { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .founder-links .btn { padding: 0.6rem 1rem; font-size: 0.85rem; }
+
+    /* ===== FAQ ===== */
+    .faq-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 1.25rem; }
+    .faq-item { border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-bg); }
+    .faq-item summary { list-style: none; cursor: pointer; padding: 1.15rem 1.25rem; display: flex; justify-content: space-between; gap: 1rem; font-family: var(--font-heading); font-weight: 600; font-size: 1rem; color: var(--color-cream); }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; color: var(--color-gold); font-size: 1.3rem; line-height: 1; transition: transform 0.2s; }
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+    .faq-item p { padding: 0 1.25rem 1.25rem; font-size: 0.95rem; }
+
+    /* ===== CONTACTO ===== */
+    .contact-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+    .form { display: grid; gap: 1.1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+    .field { display: grid; gap: 0.4rem; }
+    .field label { font-size: 0.85rem; font-weight: 500; color: var(--color-cream); }
+    .field .opt { color: var(--color-muted); font-weight: 400; }
+    .input { width: 100%; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 0.8rem 0.9rem; color: var(--color-cream); font-family: var(--font-body); font-size: 1rem; transition: border-color 0.2s; }
+    .input::placeholder { color: var(--color-muted); opacity: 0.75; }
+    .input:focus { outline: none; border-color: var(--color-gold); }
+    .input[aria-invalid="true"] { border-color: #E07A5F; }
+    select.input { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23C7A64A' stroke-width='1.5' fill='none'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.9rem center; padding-right: 2.4rem; }
+    textarea.input { min-height: 120px; resize: vertical; }
+    .field-error { font-size: 0.8rem; color: #F0A08A; min-height: 0; }
+    .privacy { font-size: 0.8rem; color: var(--color-muted); }
+    .form-status { font-size: 0.9rem; color: var(--color-success); }
+    .contact-side { display: grid; gap: 1.25rem; }
+    .contact-side h3 { font-size: 1.05rem; }
+    .contact-side .btn { width: 100%; }
+    .contact-facts { display: grid; gap: 0.9rem; margin-top: 0.5rem; }
+    .contact-facts dt { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-muted); }
+    .contact-facts dd { color: var(--color-cream); font-size: 0.95rem; }
+
+    /* ===== FOOTER ===== */
+    footer { border-top: 1px solid var(--color-border); padding: 2.5rem var(--gutter) 5.5rem; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-brand { font-family: var(--font-heading); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-gold); font-size: 0.9rem; }
+    .footer-tag { font-size: 0.85rem; color: var(--color-muted); margin-top: 0.2rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--color-text); text-decoration: none; font-size: 0.9rem; }
+    .footer-links a:hover { color: var(--color-gold); }
+    .footer-copy { font-size: 0.8rem; color: var(--color-muted); }
+
+    /* ===== ANIMACIÓN (solo con JS y sin reduced-motion) ===== */
+    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .js .reveal.visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      .btn:hover, .wsp-float:hover { transform: none; }
     }
-    .btn-linkedin:hover { background: var(--sky-bright); transform: translateY(-2px); }
 
-    /* SERVICES */
-    .services { background: linear-gradient(135deg,var(--mid) 0%,var(--stone) 100%); border-top: 1px solid rgba(139,94,60,0.15); }
-    .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; margin-top: 4rem; }
-    .service-item { padding: 2.5rem; border: 1px solid rgba(139,94,60,0.2); transition: border-color 0.3s, background 0.3s; }
-    .service-item:hover { border-color: var(--inca-red); background: rgba(199,82,64,0.04); }
-    .service-num { font-family: 'Syne', sans-serif; font-size: 3rem; font-weight: 800; color: var(--sky-bright); opacity: 0.18; line-height: 1; margin-bottom: 1rem; }
-    .service-item h3 { font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem; color: var(--cream); }
-    .service-item p { font-size: 0.8rem; line-height: 1.8; color: var(--cream-dark); opacity: 0.7; }
-
-    /* SERVICE IA HIGHLIGHT */
-    .service-ia { position: relative; overflow: hidden; background: linear-gradient(135deg, rgba(199,82,64,0.08) 0%, rgba(139,94,60,0.06) 40%, rgba(30,24,20,0.9) 100%); border: 1px solid rgba(199,82,64,0.35); padding: 3rem; }
-    .service-ia:hover { border-color: var(--inca-red); background: linear-gradient(135deg, rgba(199,82,64,0.12) 0%, rgba(139,94,60,0.08) 40%, rgba(30,24,20,0.9) 100%); }
-    .service-ia-glow { position: absolute; top: -50%; right: -20%; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(199,82,64,0.1) 0%, transparent 70%); pointer-events: none; }
-    .service-ia-badge { display: inline-block; background: var(--inca-red); color: #fff; font-family: 'Space Mono', monospace; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.4rem 1rem; margin-bottom: 1.5rem; animation: badgePulse 3s ease-in-out infinite; }
-    .service-ia-title { font-family: 'Syne', sans-serif; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 800; color: var(--cream); letter-spacing: -0.01em; text-transform: uppercase; margin-bottom: 0.5rem; }
-    .service-ia-subtitle { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 1.05rem; color: var(--gold); opacity: 0.9; }
-    .service-ia-features { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.5rem; }
-    .service-ia-features span { background: rgba(199,82,64,0.1); border: 1px solid rgba(199,82,64,0.25); padding: 0.5rem 1rem; font-size: 0.75rem; letter-spacing: 0.05em; color: var(--cream); transition: background 0.2s, border-color 0.2s; }
-    .service-ia-features span:hover { background: rgba(199,82,64,0.18); border-color: var(--inca-red); }
-    .service-ia-cta { margin-top: 2rem; background: var(--inca-red); }
-    .service-ia-cta:hover { background: var(--inca-red-light); }
-    @keyframes badgePulse { 0%,100% { box-shadow: 0 0 0 0 rgba(199,82,64,0.4); } 50% { box-shadow: 0 0 16px 4px rgba(199,82,64,0.3); } }
-    @media (max-width: 900px) {
-      .service-ia div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
-      .service-ia div[style*="flex-direction:column"] { align-items: flex-start !important; }
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1100px) {
+      .industries { grid-template-columns: repeat(3, 1fr); }
+      .steps { grid-template-columns: repeat(3, 1fr); row-gap: 2.25rem; }
     }
-
-    /* FOUNDER */
-    .founder { background: var(--dark); }
-    .founder-inner { display: grid; grid-template-columns: 320px 1fr; gap: 6rem; align-items: center; max-width: 1100px; }
-    .founder-photo { width: 100%; aspect-ratio: 3/4; background: rgba(139,94,60,0.06); border: 2px dashed rgba(139,94,60,0.3); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; position: relative; overflow: hidden; }
-    .founder-photo::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg,var(--gold),var(--inca-red),var(--sky)); }
-    .founder-photo-hint { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); opacity: 0.4; text-align: center; padding: 0 1rem; }
-    .founder-name { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(1.8rem,2.5vw,2.8rem); letter-spacing: -0.01em; line-height: 1.1; margin-bottom: 0.3rem; }
-    .founder-role { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 1.1rem; color: var(--gold); opacity: 0.9; margin-bottom: 2rem; }
-    .founder-bio { font-size: 0.85rem; line-height: 2; color: var(--cream-dark); opacity: 0.75; margin-bottom: 1rem; }
-    .founder-credentials { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
-    .credential { display: flex; align-items: center; gap: 0.5rem; background: rgba(139,94,60,0.1); border: 1px solid rgba(139,94,60,0.25); padding: 0.5rem 1rem; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
-    .credential::before { content: '✓'; font-size: 0.7rem; }
-    .founder-social { display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
-    .social-link { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--cream); border: 1px solid rgba(245,239,224,0.15); padding: 0.6rem 1.2rem; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; transition: border-color 0.25s, color 0.25s; }
-    .social-link:hover { border-color: var(--gold); color: var(--gold); }
-    .social-link svg { width: 14px; height: 14px; }
-
-    /* FAQ */
-    .faq { background: var(--mid); }
-    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 4rem; }
-    .faq-item { background: rgba(30,24,20,0.5); padding: 2.5rem; border-bottom: 1px solid rgba(139,94,60,0.15); transition: background 0.3s; }
-    .faq-item:hover { background: rgba(199,82,64,0.04); }
-    .faq-q { font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--cream); margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
-    .faq-q .icon { color: var(--gold); font-size: 1.2rem; flex-shrink: 0; line-height: 1; }
-    .faq-a { font-size: 0.8rem; line-height: 1.9; color: var(--cream-dark); opacity: 0.75; }
-
-    /* CTA */
-    .cta-section { background: var(--dark); text-align: center; padding: 8rem 4rem; position: relative; overflow: hidden; }
-    .cta-section::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle,rgba(199,82,64,0.06) 0%,rgba(201,168,76,0.04) 40%,transparent 70%); pointer-events: none; }
-    .cta-section h2 { font-size: clamp(2.5rem,5vw,5rem); margin-bottom: 1.5rem; }
-    .cta-sub { font-size: 0.85rem; line-height: 1.8; color: var(--cream-dark); opacity: 0.65; max-width: 45ch; margin: 0 auto 3rem; }
-    .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-    .cta-info { margin-top: 4rem; display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap; }
-    .cta-info-item { text-align: center; }
-    .cta-info-label { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); opacity: 0.6; margin-bottom: 0.4rem; }
-    .cta-info-val { font-size: 0.85rem; opacity: 0.75; }
-
-    /* CONTACT FORM */
-    .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; max-width: 1000px; margin: 3rem auto 0; text-align: left; position: relative; z-index: 2; }
-    .contact-form { display: flex; flex-direction: column; gap: 1.5rem; background: rgba(30,24,20,0.5); padding: 3rem; border: 1px solid rgba(139,94,60,0.15); }
-    .form-group { display: flex; flex-direction: column; gap: 0.6rem; }
-    .form-group label { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); opacity: 0.8; }
-    .form-control { background: rgba(26,20,16,0.8); border: 1px solid rgba(245,239,224,0.15); padding: 1rem; color: var(--cream); font-family: 'Space Mono', monospace; font-size: 0.8rem; transition: border-color 0.3s, background 0.3s; width: 100%; border-radius: 0; }
-    .form-control:focus { outline: none; border-color: var(--gold); background: rgba(201,168,76,0.05); }
-    .form-control::placeholder { color: var(--cream-dark); opacity: 0.3; }
-    textarea.form-control { resize: vertical; min-height: 120px; }
-    .contact-info-panel { background: linear-gradient(135deg,var(--mid) 0%,var(--stone) 100%); padding: 3rem; border: 1px solid rgba(139,94,60,0.25); display: flex; flex-direction: column; gap: 2rem; justify-content: center; }
-
-    /* FOOTER */
-    footer { background: var(--stone); padding: 3rem 4rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(139,94,60,0.2); flex-wrap: wrap; gap: 1.5rem; }
-    .footer-brand { display: flex; flex-direction: column; gap: 0.3rem; }
-    .footer-brand .name { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); }
-    .footer-brand .entity { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.35; }
-    .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
-    .footer-links a { color: var(--cream); text-decoration: none; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.4; transition: opacity 0.2s; }
-    .footer-links a:hover { opacity: 0.8; color: var(--gold); }
-    .footer-social { display: flex; gap: 0.8rem; align-items: center; }
-    .footer-social a { width: 34px; height: 34px; border: 1px solid rgba(245,239,224,0.15); display: flex; align-items: center; justify-content: center; text-decoration: none; color: var(--cream); opacity: 0.5; transition: opacity 0.2s, border-color 0.2s; }
-    .footer-social a:hover { opacity: 1; border-color: var(--gold); color: var(--gold); }
-    .footer-social svg { width: 15px; height: 15px; }
-    .footer-right { font-size: 0.75rem; letter-spacing: 0.12em; opacity: 0.5; text-align: right; }
-
-    /* DIVIDER */
-    .inca-divider { width: 100%; height: 5px; background: repeating-linear-gradient(90deg,var(--gold) 0px,var(--gold) 10px,transparent 10px,transparent 14px,var(--inca-red) 14px,var(--inca-red) 24px,transparent 24px,transparent 28px,var(--earth) 28px,var(--earth) 36px,transparent 36px,transparent 40px,var(--sky-bright) 40px,var(--sky-bright) 48px,transparent 48px,transparent 52px); opacity: 0.65; }
-
-    /* ANIMATIONS */
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes scrollPulse { 0%,100% { opacity: 0.2; } 50% { opacity: 0.8; } }
-    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
-    .float-anim { animation: float 6s ease-in-out infinite; }
-    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    /* RESPONSIVE */
-    @media (max-width: 900px) {
-      .hero { grid-template-columns: 1fr; }
-      .hero-right { display: none; }
-      .about { grid-template-columns: 1fr; gap: 3rem; }
-      .about-pillars { grid-template-columns: 1fr; }
-      .products-grid { grid-template-columns: 1fr; }
-      .services-grid { grid-template-columns: 1fr; }
-      .service-item[style*="span 3"] { grid-column: span 1 !important; }
-      .forwhom-grid { grid-template-columns: 1fr 1fr; }
-      .founder-inner { grid-template-columns: 1fr; }
-      .founder-photo { aspect-ratio: 1/1; max-width: 260px; }
-      .faq-grid { grid-template-columns: 1fr; }
-      nav { padding: 1.5rem 1.5rem; }
-      .nav-links { display: none; }
-      section { padding: 5rem 1.5rem; }
-      footer { flex-direction: column; text-align: center; align-items: center; }
-      .footer-right { text-align: center; }
-      .hero-stats { left: 1.5rem; gap: 2rem; }
-      .product-card[style*="span 2"] { grid-column: span 1 !important; }
-      .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
-      .contact-form, .contact-info-panel { padding: 2rem 1.5rem; }
-
-      /* Typography adjustments for mobile */
-      .hero-desc { font-size: 0.85rem; }
-      .hero-value { font-size: clamp(0.9rem, 1.2vw, 1.05rem); }
-      .forwhom-card p, .pillar p, .service-item p, .faq-a { font-size: 0.85rem; }
-      .forwhom-intro, .about-text p, .product-card p, .founder-bio, .cta-sub { font-size: 0.9rem; }
-      .forwhom-card h3, .pillar h3 { font-size: 0.9rem; }
-      .service-item h3, .faq-q { font-size: 1rem; }
-      .btn-primary, .btn-outline, .btn-wsp, .btn-linkedin { font-size: 0.8rem; padding: 1rem 2rem; }
-      .stat-label, .product-label, .form-group label, .cta-info-label { font-size: 0.75rem; }
-      .feature, .credential, .tag, .social-link { font-size: 0.75rem; }
-      .form-control { font-size: 0.85rem; }
-      .footer-links a, .footer-right, .footer-brand .entity { font-size: 0.75rem; }
+    @media (max-width: 960px) {
+      .nav-toggle { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--color-bg); border-bottom: 1px solid var(--color-border); padding: 0.5rem var(--gutter) 1rem; }
+      .nav-links.open { display: flex; }
+      .nav-links a { display: block; padding: 0.8rem 0; border-bottom: 1px solid rgba(64,55,43,0.5); font-size: 1rem; }
+      .hero { min-height: auto; }
+      .hero-grid, .trust-grid, .about-grid, .contact-grid, .vertical-band { grid-template-columns: 1fr; }
+      .hero-visual { max-width: 560px; width: 100%; margin: 0 auto; }
+      .grid-3 { grid-template-columns: 1fr 1fr; }
+      .projects { grid-template-columns: 1fr; }
+      .faq-list { grid-template-columns: 1fr; }
     }
-    @media (max-width: 500px) {
-      .forwhom-grid { grid-template-columns: 1fr; }
+    @media (max-width: 640px) {
+      .nav-cta { display: none; }
+      .grid-3, .trust-list, .industries, .steps, .form-row, .credentials { grid-template-columns: 1fr; }
+      .hero-ctas .btn { width: 100%; }
+      .founder { grid-template-columns: 1fr; }
+      .founder-photo { width: 88px; height: 88px; font-size: 1.5rem; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
 <body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
 
-  <!-- WSP FLOAT -->
-  <a href="https://wa.me/51921451334?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20desarrollo." class="wsp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
-    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/51921451334?text=Hola%20Andes%20Tech%20Lab%2C%20les%20escribo%20desde%20su%20web.%20Quisiera%20conversar%20sobre%20un%20proyecto." class="wsp-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
   <!-- NAV -->
-  <nav>
-    <div class="nav-logo">
-      <span class="main-name">Andes Tech Lab</span>
-      
-    </div>
-    <ul class="nav-links">
-      <li><a href="#forwhom">¿Para quién?</a></li>
-      <li><a href="#alianza-contable">Para Contadores</a></li>
-      <li><a href="#about">Nosotros</a></li>
-      <li><a href="#products">Productos</a></li>
-      <li><a href="#services">Servicios</a></li>
-      <li><a href="#founder">Fundador</a></li>
-      <li><a href="#faq">FAQ</a></li>
-    </ul>
-    <a href="https://wa.me/51921451334?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios." class="btn-primary" style="padding:0.6rem 1.4rem;" target="_blank">💬 Hablemos</a>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <svg class="hero-geo" viewBox="0 0 500 500" fill="none">
-      <rect x="250" y="50" width="300" height="300" transform="rotate(45 250 250)" stroke="white" stroke-width="1"/>
-      <rect x="250" y="100" width="200" height="200" transform="rotate(45 250 250)" stroke="white" stroke-width="1"/>
-      <rect x="250" y="150" width="100" height="100" transform="rotate(45 250 250)" stroke="white" stroke-width="1"/>
-    </svg>
-    <div class="hero-left">
-      <div class="hero-eyebrow"><span class="line"></span><span>Tecnología desde los Andes · Lima, Perú</span></div>
-      <h1>APPS Y SISTEMAS<br><span class="accent">para tu negocio</span>EN PERÚ</h1>
-      <p class="hero-value">Digitalizamos emprendimientos y empresas peruanas con apps móviles, sistemas de gestión y plataformas web — rápido, accesible y pensado para el mercado local.</p>
-      <p class="hero-desc">Lima · 14 años de experiencia empresarial · Stack tecnológico moderno</p>
-      <div class="hero-cta-group">
-        <a href="https://wa.me/51921451334?text=Hola%2C%20quiero%20digitalizar%20mi%20negocio." class="btn-wsp" target="_blank">
-          <svg viewBox="0 0 24 24" fill="white" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          WhatsApp · +51 921 451 334
-        </a>
-        <a href="#products" class="btn-outline">Ver Proyectos →</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio" class="nav-logo">Andes Tech Lab</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#soluciones">Soluciones</a></li>
+        <li><a href="#industrias">Industrias</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="https://wa.me/51921451334?text=Hola%20Andes%20Tech%20Lab%2C%20les%20escribo%20desde%20su%20web.%20Quisiera%20conversar%20sobre%20un%20proyecto." class="btn btn-primary nav-cta" target="_blank" rel="noopener">Hablemos</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
       </div>
-    </div>
-    <div class="hero-right">
-      <div class="hero-visual float-anim">
-        <svg viewBox="0 0 480 360" fill="none">
-          <defs>
-            <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1A2E3D"/><stop offset="100%" stop-color="#1A1410"/></linearGradient>
-            <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3D5A6E"/><stop offset="100%" stop-color="#2B2420"/></linearGradient>
-            <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2A3E4E"/><stop offset="100%" stop-color="#1A1410"/></linearGradient>
-            <linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E8C96A" stop-opacity="0.9"/><stop offset="100%" stop-color="#C9A84C" stop-opacity="0.3"/></linearGradient>
-          </defs>
-          <rect width="480" height="360" fill="url(#sg)"/>
-          <circle cx="60" cy="40" r="1" fill="white" opacity="0.6"/><circle cx="120" cy="20" r="1.5" fill="white" opacity="0.4"/><circle cx="200" cy="55" r="1" fill="white" opacity="0.5"/><circle cx="340" cy="30" r="1.5" fill="white" opacity="0.7"/><circle cx="420" cy="60" r="1" fill="white" opacity="0.4"/><circle cx="380" cy="15" r="1" fill="white" opacity="0.6"/><circle cx="280" cy="42" r="1.5" fill="white" opacity="0.3"/>
-          <path d="M0 200 L80 120 L160 160 L240 90 L320 140 L400 100 L480 150 L480 360 L0 360Z" fill="url(#m2)" opacity="0.6"/>
-          <path d="M0 240 L60 170 L130 200 L200 130 L280 180 L350 150 L420 190 L480 160 L480 360 L0 360Z" fill="url(#m1)"/>
-          <path d="M200 130 L215 110 L230 125 L245 105 L260 120 L250 135 L240 125 L228 140Z" fill="url(#sn)" opacity="0.8"/>
-          <path d="M350 150 L362 135 L374 148 L366 158Z" fill="url(#sn)" opacity="0.6"/>
-          <path d="M0 280 Q100 240 200 260 Q300 280 400 250 Q440 240 480 255 L480 360 L0 360Z" fill="#3D2E22"/>
-          <path d="M0 310 Q120 290 240 300 Q360 310 480 295 L480 360 L0 360Z" fill="#2B2420"/>
-          <path d="M240 90 L252 150 L260 200 L255 240" stroke="#C9A84C" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 4"/>
-          <g transform="translate(320,200) scale(0.8)" opacity="0.5"><line x1="0" y1="30" x2="0" y2="10" stroke="#C9A84C" stroke-width="1.5"/><ellipse cx="0" cy="8" rx="12" ry="4" stroke="#C9A84C" stroke-width="1.5" fill="none"/></g>
-          <g transform="translate(200,125)" opacity="0.7"><circle cx="0" cy="-8" r="6" fill="none" stroke="#C9A84C" stroke-width="1.5"/><circle cx="0" cy="-8" r="2" fill="#C9A84C"/><line x1="0" y1="-2" x2="0" y2="4" stroke="#C9A84C" stroke-width="1.5"/></g>
-          <text x="240" y="300" text-anchor="middle" font-family="Syne" font-size="80" font-weight="800" fill="#C9A84C" opacity="0.04">ATL</text>
-        </svg>
-      </div>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><span class="stat-num">79+</span><span class="stat-label">Destinos mapeados</span></div>
-      <div class="stat"><span class="stat-num">14</span><span class="stat-label">Años de experiencia</span></div>
-      <div class="stat"><span class="stat-num">5</span><span class="stat-label">Plataformas activas</span></div>
-    </div>
-    <div class="scroll-indicator"><div class="scroll-line"></div><span>Scroll</span></div>
-  </section>
+    </nav>
+  </header>
 
-  <div class="inca-divider"></div>
+  <main id="main">
 
-  <!-- FOR WHOM -->
-  <section class="forwhom" id="forwhom">
-    <div class="section-label reveal"><span class="num">00</span><span class="divider"></span><span class="title-sm">¿Para quién?</span></div>
-    <h2 class="reveal">Trabajamos con<br><em>emprendimientos</em> que quieren crecer</h2>
-    <p class="forwhom-intro reveal">Nos especializamos en digitalizar negocios peruanos que ya funcionan y necesitan tecnología para escalar — sin procesos complicados ni costos de grandes corporaciones.</p>
-    <div class="forwhom-grid">
-      <div class="forwhom-card reveal"><span class="forwhom-icon">🍽️</span><h3>Restaurantes</h3><p>Que quieren controlar pedidos, cocina y caja desde una app sin depender de papel.</p></div>
-      <div class="forwhom-card reveal"><span class="forwhom-icon">👟</span><h3>Tiendas Retail</h3><p>Calzado, ropa y accesorios que necesitan control de inventario y punto de venta digital.</p></div>
-      <div class="forwhom-card reveal"><span class="forwhom-icon">🚗</span><h3>Servicios Locales</h3><p>Cocheras, carwash y negocios de servicio que quieren ordenar su operación diaria.</p></div>
-      <div class="forwhom-card reveal"><span class="forwhom-icon">🏛️</span><h3>Municipalidades & ONGs</h3><p>Instituciones que buscan plataformas de turismo, conectividad o gestión territorial.</p></div>
-    </div>
-  </section>
-
-  <div class="inca-divider"></div>
-
-  <!-- IA & ALIANZAS CONTABLES -->
-  <section class="about" id="alianza-contable" style="background: var(--dark); border-top: 1px solid rgba(139,94,60,0.15);">
-    <div class="about-text">
-      <div class="section-label reveal"><span class="num">01</span><span class="divider"></span><span class="title-sm">Alianza Estratégica</span></div>
-      <h2 class="reveal">Software e IA para<br><em>Estudios Contables</em></h2>
-      <p class="reveal">Como contador profesional, conocemos tus principales dolores de cabeza: perseguir a los clientes a fin de mes por sus deudas o comprobantes, el desorden en sus cajas que te hace perder tiempo cuadrando Excel, y el fastidio de responder consultas repetitivas sobre impuestos, SIRE o detracciones.</p>
-      <p class="reveal">Podemos ser tu aliado tecnológico. Creamos <strong>sistemas de ventas (POS)</strong> que ordenan a tus clientes (entregándote reportes limpios y listos para SUNAT) y desarrollamos <strong>Chatbots con Inteligencia Artificial</strong> personalizados para tu propio estudio o cartera de clientes.</p>
-      <div class="about-pillars reveal">
-        <div class="pillar" style="background:rgba(26,20,16,0.8);"><div class="pillar-icon">🤖</div><h3>Chatbots Embebidos (IA)</h3><p>Integrados directamente en tu app o portal web. Automatiza respuestas recurrentes a clientes, cronogramas y recepción de requerimientos 24/7.</p></div>
-        <div class="pillar" style="background:rgba(26,20,16,0.8);"><div class="pillar-icon">🤝</div><h3>Partnership</h3><p>Recomienda nuestros sistemas a tus clientes. Ellos modernizan su negocio y tú recibes su data contable procesada, exacta y a tiempo.</p></div>
-      </div>
-    </div>
-    <div class="about-visual reveal">
-      <div style="background: linear-gradient(135deg,var(--mid) 0%,var(--stone) 100%); border:1px solid rgba(139,94,60,0.25); padding: 3rem 2rem; display:flex; flex-direction:column; gap: 2rem; align-items:center; text-align:center; height:100%; justify-content:center;">
-        <svg viewBox="0 0 64 64" fill="none" style="width:64px; height:64px; color:var(--gold);">
-          <rect x="8" y="12" width="48" height="40" rx="4" stroke="currentColor" stroke-width="2"/>
-          <path d="M22 24h20M22 32h20M22 40h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="44" cy="40" r="4" fill="currentColor"/>
-          <path d="M44 44 l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-        <h3 style="font-family:'Syne',sans-serif; font-size:1.2rem; font-weight:700; color:var(--cream); letter-spacing: -0.02em;">Transforma tu<br>Estudio Contable</h3>
-        <p style="font-size:0.75rem; line-height:1.7; color:var(--cream-dark); opacity:0.7; max-width: 32ch;">Diferénciate de otros estudios contables ofreciendo soluciones modernas de tecnología e Inteligencia Artificial a tus empresas clientes.</p>
-        <a href="#contact" class="btn-outline" style="margin-top:1rem;">Charlemos de Alianzas →</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="inca-divider"></div>
-
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="about-text">
-      <div class="section-label reveal"><span class="num">02</span><span class="divider"></span><span class="title-sm">Quiénes somos</span></div>
-      <h2 class="reveal">Tecnología que<br><em>entiende el terreno</em></h2>
-      <p class="reveal">Somos una empresa tecnológica con sede en Lima, Perú, con presencia operativa en Ayacucho y las regiones del VRAEM. Combinamos experiencia ejecutiva en agronegocios con ingeniería de software moderna para crear productos digitales que resuelven problemas reales del mercado peruano.</p>
-      <p class="reveal">Desde instalar conectividad Starlink en comunidades remotas de la selva, hasta desarrollar plataformas de turismo y sistemas para restaurantes — construimos tecnología que conecta el Perú desde adentro.</p>
-      <div class="about-pillars reveal">
-        <div class="pillar"><div class="pillar-icon">🗺️</div><h3>Turismo Digital</h3><p>Plataformas interactivas para explorar el patrimonio cultural y natural del Perú.</p></div>
-        <div class="pillar"><div class="pillar-icon">📡</div><h3>Conectividad</h3><p>Servicios Starlink para comunidades rurales y remotas en zonas de difícil acceso.</p></div>
-        <div class="pillar"><div class="pillar-icon">☀️</div><h3>Energía Solar</h3><p>Instalaciones de energía solar para hogares y negocios en zonas periféricas.</p></div>
-        <div class="pillar"><div class="pillar-icon">📱</div><h3>Apps Móviles</h3><p>Desarrollo de aplicaciones nativas con React Native para iOS y Android.</p></div>
-      </div>
-    </div>
-    <div class="about-visual reveal">
-      <div class="location-badge">📍 Lima, Perú — Con presencia en Ayacucho & VRAEM</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;margin-bottom:1rem;opacity:0.8;letter-spacing:0.05em;text-transform:uppercase;">Stack Tecnológico</h3>
-      <div class="tech-stack">
-        <span class="tag">React Native</span><span class="tag">Next.js</span><span class="tag">NestJS</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Python</span><span class="tag">Firebase</span><span class="tag">Railway</span><span class="tag">Google Maps API</span><span class="tag">RevenueCat</span><span class="tag">Starlink</span><span class="tag">Solar Systems</span>
-      </div>
-      <div style="margin-top:2.5rem;border:1px solid rgba(139,94,60,0.2);padding:2rem;background:rgba(139,94,60,0.05);">
-        <div style="font-size:0.55rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);opacity:0.6;margin-bottom:0.8rem;">Cobertura Actual</div>
-        <div style="display:flex;justify-content:space-between;align-items:flex-end;">
-          <div><div style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--gold);">42</div><div style="font-size:0.55rem;letter-spacing:0.2em;text-transform:uppercase;opacity:0.58;">Ayacucho</div></div>
-          <div style="text-align:center;"><div style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--sky-light);">79+</div><div style="font-size:0.55rem;letter-spacing:0.2em;text-transform:uppercase;opacity:0.58;">Total Perú</div></div>
-          <div style="text-align:right;"><div style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--cream);">∞</div><div style="font-size:0.55rem;letter-spacing:0.2em;text-transform:uppercase;opacity:0.58;">Potencial</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="inca-divider"></div>
-
-  <!-- PRODUCTS -->
-  <section class="products" id="products">
-    <div class="products-header">
-      <div class="section-label reveal"><span class="num">03</span><span class="divider"></span><span class="title-sm">Nuestros Productos</span></div>
-      <h2 class="reveal">Los proyectos que<br><em>estamos construyendo</em></h2>
-    </div>
-    <div class="products-grid">
-
-      <div class="product-card reveal">
-        <div class="product-label">App Móvil · Turismo · iOS & Android</div>
-        <h3>Explora Perú</h3><p class="product-tagline">Tu guía interactiva del Perú profundo</p>
-        <p>Plataforma de turismo con mapas interactivos, más de 79 destinos registrados y contenido detallado sobre el patrimonio cultural y natural del Perú. Desarrollada en React Native con integración a Google Maps API.</p>
-        <div class="product-image">
-          <img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/ExploraPeru_llnxd7.png" alt="Explora Perú - App de turismo interactivo" loading="lazy" />
-        </div>
-        <div class="product-features"><span class="feature">79+ Destinos</span><span class="feature active">Mapas Offline</span><span class="feature">Multilenguaje</span><span class="feature active">Google Play</span></div>
-        <a href="https://www.exploraperu.travel/" class="btn-outline product-link" target="_blank" rel="noopener">Visitar Explora Perú →</a>
-      </div>
-
-      <div class="product-card reveal">
-        <div class="product-label">E-Commerce · Productos Naturales · Web</div>
-        <h3>Living Andes Store</h3><p class="product-tagline">Lo mejor de los Andes para el mundo</p>
-        <p>Tienda en línea de productos naturales y artesanales del Perú. Café, cacao y productos premium de las regiones andinas y amazónicas, con envíos nacionales e internacionales.</p>
-        <div class="product-image">
-          <img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/LivingAndesStore_evsz55.png" alt="Living Andes Store - E-commerce de productos naturales" loading="lazy" />
-        </div>
-        <div class="product-features"><span class="feature">Café & Cacao</span><span class="feature">Envío Nacional</span><span class="feature">Productos Premium</span><span class="feature">SEO Optimizado</span></div>
-        <a href="https://www.livingandesstore.com/pe" class="btn-outline product-link" target="_blank" rel="noopener">Visitar Tienda →</a>
-      </div>
-
-      <div class="product-card reveal">
-        <div class="product-label">App Móvil · Restaurantes · iOS & Android</div>
-        <h3>RestaurantOS</h3><p class="product-tagline">Del pedido a la cocina, en tiempo real</p>
-        <p>Sistema de operaciones para restaurantes con sincronización en tiempo real entre dispositivos de meseros y pantallas de cocina. Gestión de mesas, pedidos, caja e inventario desde una sola app.</p>
-        <div class="image-placeholder">
-          <svg class="placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="14" y="4" width="20" height="36" rx="3" stroke="#C9A84C" stroke-width="1.5"/><line x1="14" y1="10" x2="34" y2="10" stroke="#C9A84C" stroke-width="1" stroke-opacity="0.5"/><rect x="17" y="14" width="14" height="6" rx="1" stroke="#C9A84C" stroke-width="1" stroke-opacity="0.5"/><circle cx="20" cy="24" r="2" stroke="#C9A84C" stroke-width="1" stroke-opacity="0.4"/><circle cx="28" cy="24" r="2" stroke="#C9A84C" stroke-width="1" stroke-opacity="0.4"/></svg>
-          <div class="placeholder-text">Próximamente</div><div class="placeholder-hint">En desarrollo</div>
-        </div>
-        <div class="product-features"><span class="feature">Tiempo Real</span><span class="feature">Multi-dispositivo</span><span class="feature">Gestión de Caja</span><span class="feature beta">Beta Activo</span></div>
-      </div>
-
-      <div class="product-card reveal">
-        <div class="product-label">App Web · Retail · Tiendas de Calzado</div>
-        <h3>ZapatosPOS</h3><p class="product-tagline">Control total para tu tienda de calzado</p>
-        <p>Plataforma web para pequeñas tiendas de calzado. Control de inventario por talla y modelo, punto de venta, historial de clientes y reportes de ventas — simple, rápido y desde cualquier dispositivo.</p>
-        <div class="product-image">
-          <img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/ADmintienda_gm1uwd.png" alt="ZapatosPOS - Sistema de punto de venta para calzado" loading="lazy" />
-        </div>
-        <div class="product-features"><span class="feature">Control de Stock</span><span class="feature">Por Tallas</span><span class="feature">Punto de Venta</span><span class="feature">Reportes</span></div>
-        <a href="https://www.admintienda.store/" class="btn-outline product-link" target="_blank" rel="noopener">Visitar ZapatosPOS →</a>
-      </div>
-
-      <div class="product-card reveal" style="grid-column: span 2;">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;">
-          <div>
-            <div class="product-label">App Web & Móvil · Cocheras & Carwash</div>
-            <h3>ParkWash Manager</h3><p class="product-tagline">Gestión inteligente para cocheras y lavaderos</p>
-            <p>Sistema integral para estacionamiento y carwash. Control de entrada y salida de vehículos, turnos de lavado, cobros, historial por placa, reportes diarios y gestión del personal operativo.</p>
-            <div class="product-features" style="margin-top:1.5rem;"><span class="feature">Control por Placa</span><span class="feature">Turnos de Lavado</span><span class="feature">Cobros & Caja</span><span class="feature">Reportes Diarios</span><span class="feature">Gestión de Personal</span></div>
-            <a href="https://www.admintienda.store/" class="btn-outline product-link" target="_blank" rel="noopener">Visitar ParkWash →</a>
-          </div>
-          <div class="product-image" style="height:240px;">
-            <img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/ADmintienda_gm1uwd.png" alt="ParkWash Manager - Sistema de gestión para cocheras" loading="lazy" />
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <div class="inca-divider"></div>
-
-  <!-- SERVICES -->
-  <section class="services" id="services">
-    <div class="section-label reveal"><span class="num">04</span><span class="divider"></span><span class="title-sm">Servicios</span></div>
-    <h2 class="reveal">Lo que podemos<br><em>hacer por ti</em></h2>
-    <div class="services-grid">
-      <div class="service-item reveal"><div class="service-num">01</div><h3>Apps Móviles</h3><p>iOS y Android con React Native y TypeScript. Del diseño UX a la publicación en stores.</p></div>
-      <div class="service-item reveal"><div class="service-num">02</div><h3>Plataformas Web</h3><p>Escalables con Next.js y NestJS, integradas a la nube, APIs externas y sistemas de pagos.</p></div>
-      <div class="service-item reveal"><div class="service-num">03</div><h3>Conectividad Rural</h3><p>Instalación de antenas Starlink para comunidades remotas en sierra y selva peruana.</p></div>
-      <div class="service-item reveal"><div class="service-num">04</div><h3>Turismo Digital</h3><p>Plataformas con mapas interactivos, integraciones gubernamentales y gestión de destinos.</p></div>
-      <div class="service-item reveal"><div class="service-num">05</div><h3>Consultoría Tech</h3><p>Asesoramos a municipalidades y emprendedores en estrategia tecnológica y selección de herramientas.</p></div>
-      <div class="service-item reveal"><div class="service-num">06</div><h3>E-Commerce</h3><p>Tiendas en línea con pasarelas de pago, gestión de inventarios y logística de envíos.</p></div>
-      <div class="service-item service-ia reveal" style="grid-column:span 3;">
-        <div class="service-ia-glow"></div>
-        <div class="service-ia-badge">🔥 TENDENCIA 2025–2026</div>
-        <div style="display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:start;">
-          <div style="display:flex;flex-direction:column;align-items:center;gap:1rem;">
-            <div class="service-num" style="font-size:4rem;margin:0;color:var(--inca-red);opacity:0.35;">07</div>
-            <svg viewBox="0 0 64 64" fill="none" style="width:56px;height:56px;opacity:0.8;">
-              <circle cx="32" cy="20" r="12" stroke="var(--inca-red)" stroke-width="1.5" fill="none"/>
-              <circle cx="32" cy="20" r="4" fill="var(--inca-red)" opacity="0.6"/>
-              <path d="M20 38 Q26 30 32 32 Q38 30 44 38" stroke="var(--gold)" stroke-width="1.5" fill="none"/>
-              <line x1="32" y1="32" x2="32" y2="50" stroke="var(--gold)" stroke-width="1.5"/>
-              <line x1="24" y1="50" x2="40" y2="50" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
-              <circle cx="20" cy="14" r="2" fill="var(--sky-bright)" opacity="0.5"/><circle cx="44" cy="14" r="2" fill="var(--sky-bright)" opacity="0.5"/>
-              <line x1="22" y1="14" x2="26" y2="16" stroke="var(--sky-bright)" stroke-width="1" opacity="0.4"/>
-              <line x1="42" y1="14" x2="38" y2="16" stroke="var(--sky-bright)" stroke-width="1" opacity="0.4"/>
-            </svg>
-          </div>
-          <div>
-            <h3 class="service-ia-title">Inteligencia Artificial & Transformación Digital</h3>
-            <p class="service-ia-subtitle">La ventaja competitiva que tu negocio necesita hoy</p>
-            <p style="opacity:0.8;margin-top:1rem;">Acompañamos empresas y negocios en su transformación integral: implementamos <strong>Chatbots Inteligentes integrados en tu propia App o Web</strong> que atienden clientes 24/7 y herramientas de gestión que automatizan procesos y reducen costos.</p>
-            <p style="opacity:0.7;margin-top:0.8rem;">Si tu negocio todavía usa papel, Excel o dedicas horas a responder las mismas preguntas — <strong style="color:var(--inca-red);">podemos llevarte al siguiente nivel.</strong></p>
-            <div class="service-ia-features">
-              <span>🤖 Chatbots con IA</span>
-              <span>⚡ Automatización de procesos</span>
-              <span>📊 Reportes inteligentes</span>
-              <span>💬 Atención 24/7</span>
-              <span>🔗 Integración en tu App/Web</span>
-            </div>
-            <a href="https://wa.me/51921451334?text=Hola%2C%20me%20interesa%20implementar%20IA%20en%20mi%20negocio." class="btn-primary service-ia-cta" target="_blank">Quiero IA en mi negocio →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="inca-divider"></div>
-
-  <!-- FOUNDER -->
-  <section class="founder" id="founder">
-    <div class="section-label reveal"><span class="num">05</span><span class="divider"></span><span class="title-sm">El Fundador</span></div>
-    <div class="founder-inner reveal">
-      <div>
-        <div class="founder-photo">
-          <svg width="64" height="64" viewBox="0 0 64 64" fill="none" opacity="0.25"><circle cx="32" cy="24" r="14" stroke="#C9A84C" stroke-width="1.5"/><path d="M8 56c0-13.255 10.745-24 24-24s24 10.745 24 24" stroke="#C9A84C" stroke-width="1.5"/></svg>
-          <div class="founder-photo-hint">Agregar foto del fundador</div>
-        </div>
-      </div>
-      <div>
-        <div class="founder-name">Pablo Guzman</div>
-        <div class="founder-role">Founder Tech Lead · Andes Tech Lab</div>
-        <p class="founder-bio">Product Engineer con 14 años de experiencia ejecutiva como Gerente General de Comercial Industrial RYM SAC, empresa agroindustrial especializada en café y cacao del VRAEM. Combina visión de negocios con ingeniería de software moderna en React Native, Node.js, NestJS y Next.js.</p>
-        <p class="founder-bio">Ha liderado proyectos de conectividad Starlink en zonas rurales de la selva peruana, instalaciones de energía solar y el desarrollo de plataformas de turismo digital con respaldo de municipalidades de Ayacucho. Su enfoque: tecnología que entiende el contexto peruano.</p>
-        <div class="founder-credentials">
-          <span class="credential">14 años en gestión empresarial</span>
-          <span class="credential">Full-stack software engineer</span>
-          <span class="credential">Proyectos de conectividad rural</span>
-          <span class="credential">Lima · Ayacucho · VRAEM</span>
-        </div>
-        <div class="founder-social">
-          <a href="https://www.linkedin.com/company/andestechlab" class="social-link" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-            LinkedIn · Andes Tech Lab
-          </a>
-          <a href="https://wa.me/51921451334" class="social-link" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            +51 921 451 334
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="inca-divider"></div>
-
-  <!-- FAQ -->
-  <section class="faq" id="faq">
-    <div class="section-label reveal"><span class="num">06</span><span class="divider"></span><span class="title-sm">Preguntas Frecuentes</span></div>
-    <h2 class="reveal">Lo que nos suelen<br><em>preguntar</em></h2>
-    <div class="faq-grid">
-      <div class="faq-item reveal">
-        <div class="faq-q">¿Cuánto cuesta desarrollar una app o sistema? <span class="icon">+</span></div>
-        <div class="faq-a">Depende del alcance. Trabajamos con presupuestos adaptados al tamaño del negocio — desde sistemas simples para una tienda hasta plataformas completas. Lo primero es una llamada sin costo para entender lo que necesitas.</div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-q">¿Trabajan con empresas fuera de Lima? <span class="icon">+</span></div>
-        <div class="faq-a">Sí. Tenemos presencia en Ayacucho y hemos trabajado en zonas del VRAEM y selva. Operamos 100% remoto para todo el Perú y también para proyectos en el extranjero.</div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-q">¿Cuánto tiempo toma desarrollar un proyecto? <span class="icon">+</span></div>
-        <div class="faq-a">Un sistema básico puede estar listo en 4–8 semanas. Una app móvil completa típicamente toma 2–4 meses. Entregamos versiones funcionales progresivas para que puedas validar antes del lanzamiento final.</div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-q">¿Dan soporte después del lanzamiento? <span class="icon">+</span></div>
-        <div class="faq-a">Sí. Todos nuestros proyectos incluyen un periodo de soporte post-lanzamiento. También ofrecemos planes de mantenimiento mensual para actualizaciones y mejoras continuas.</div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-q">¿Mi negocio necesita transformación digital? <span class="icon">+</span></div>
-        <div class="faq-a">Si usas papel, Excel o WhatsApp para gestionar pedidos, inventario o cobros — probablemente sí. La digitalización hoy es accesible y rentable para emprendimientos de cualquier tamaño.</div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-q">¿Puedo ver demos de los productos? <span class="icon">+</span></div>
-        <div class="faq-a">Claro. Puedes explorar Explora Perú (app de turismo) y Living Andes Store (e-commerce) directamente. Para los demás productos, escríbenos por WhatsApp y te enviamos acceso a demos funcionales.</div>
-      </div>
-    </div>
-  </section>
-
-  <div class="inca-divider"></div>
-
-  <!-- CTA / CONTACT -->
-  <section class="cta-section" id="contact">
-    <div class="section-label reveal" style="justify-content:center;"><span class="num">07</span><span class="divider"></span><span class="title-sm">Contacto</span></div>
-    <h2 class="reveal" style="text-align:center;">¿Listo para digitalizar<br><em>tu negocio?</em></h2>
-    <p class="cta-sub reveal" style="text-align:center;">Cuéntanos en qué etapa está tu proyecto. Envíanos un mensaje o escríbenos a WhatsApp (y pronto con IA).</p>
-    
-    <div class="contact-grid reveal">
-      <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Gracias por tu mensaje! Pronto añadiremos el soporte para servidor o nuestro Chat AI.');">
-        <div class="form-group">
-          <label for="name">Nombre / Empresa</label>
-          <input type="text" id="name" name="name" class="form-control" placeholder="Ej. Juan Pérez - El Buen Sabor" required>
-        </div>
-        <div class="form-group">
-          <label for="email">Correo Electrónico</label>
-          <input type="email" id="email" name="email" class="form-control" placeholder="juan@ejemplo.com" required>
-        </div>
-        <div class="form-group">
-          <label for="message">Cuéntanos sobre tu proyecto</label>
-          <textarea id="message" name="message" class="form-control" placeholder="Necesito un sistema para controlar el inventario y las ventas..." required></textarea>
-        </div>
-        <button type="submit" class="btn-primary" style="justify-content:center; margin-top:0.5rem; width:100%;">Enviar Mensaje ↗</button>
-      </form>
-
-      <div class="contact-info-panel">
+    <!-- 1. HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
         <div>
-          <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;">Contacto Directo</h3>
-          <p style="font-size:0.7rem;color:var(--cream-dark);opacity:0.7;line-height:1.8;margin-bottom:1.5rem;">Si prefieres una respuesta en menos de 24 horas, escríbenos a nuestro WhatsApp o LinkedIn.</p>
-          <div style="display:flex;flex-direction:column;gap:1rem;">
-            <a href="https://wa.me/51921451334?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20sus%20servicios%20de%20desarrollo." class="btn-wsp" target="_blank" style="justify-content:center;">
-              <svg viewBox="0 0 24 24" fill="white" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              WhatsApp Directo
-            </a>
-            <a href="https://www.linkedin.com/company/andestechlab" class="btn-linkedin" target="_blank" style="justify-content:center;">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-              LinkedIn
-            </a>
+          <p class="eyebrow">Tecnología para empresas · Perú</p>
+          <h1>Transformamos negocios a través de la <span class="accent">tecnología.</span></h1>
+          <p class="hero-highlight">Tu empresa tiene potencial. Nosotros te ayudamos a llevarlo más lejos.</p>
+          <p class="lead">Diseñamos e implementamos software empresarial, aplicaciones web y móviles, automatización e inteligencia artificial para ayudarte a gestionar mejor, optimizar procesos y crecer.</p>
+          <div class="hero-ctas">
+            <a href="#contacto" class="btn btn-primary">Solicitar asesoría tecnológica</a>
+            <a href="#proyectos" class="btn btn-outline">Explorar proyectos</a>
+          </div>
+          <div class="hero-stats">
+            <div><div class="stat-num">14+</div><div class="stat-label">Años de experiencia empresarial</div></div>
+            <div><div class="stat-num">5</div><div class="stat-label">Productos digitales propios</div></div>
+            <div><div class="stat-num">Perú</div><div class="stat-label">Atención remota en todo el país</div></div>
           </div>
         </div>
-        <div class="cta-info" style="margin-top:0;justify-content:flex-start;gap:2rem;">
-          <div class="cta-info-item" style="text-align:left;"><div class="cta-info-label">Sede Principal</div><div class="cta-info-val">Lima, Perú</div></div>
-          <div class="cta-info-item" style="text-align:left;"><div class="cta-info-label">Presencia</div><div class="cta-info-val">Ayacucho · VRAEM</div></div>
+        <div class="hero-visual" aria-label="Interfaces reales de productos de Andes Tech Lab">
+          <figure class="screen screen-main">
+            <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/ADmintienda_gm1uwd.png" alt="Panel de gestión de ZapatosPOS con inventario y ventas" width="1200" height="750" fetchpriority="high" />
+            <figcaption class="screen-tag">ZapatosPOS · Retail</figcaption>
+          </figure>
+          <figure class="screen screen-secondary">
+            <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/ExploraPeru_llnxd7.png" alt="Plataforma Explora Perú con mapa de destinos" width="800" height="600" />
+            <figcaption class="screen-tag">Explora Perú</figcaption>
+          </figure>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
+    <!-- 2. CONFIANZA -->
+    <section class="section-alt" id="experiencia">
+      <div class="container trust-grid">
+        <div class="reveal">
+          <p class="eyebrow">Por qué Andes Tech Lab</p>
+          <h2>Experiencia empresarial. Ingeniería tecnológica. <span class="accent">Soluciones reales.</span></h2>
+          <p class="lead">Combinamos visión de negocio, conocimiento operativo e ingeniería de software para desarrollar tecnología que responde a necesidades reales de las empresas.</p>
+          <div class="stack">
+            <p class="stack-title">Tecnologías que usamos</p>
+            <div class="tags">
+              <span class="tag">React</span><span class="tag">React Native</span><span class="tag">Next.js</span><span class="tag">NestJS</span><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">Firebase</span><span class="tag">Google Maps API</span><span class="tag">RevenueCat</span>
+            </div>
+          </div>
+        </div>
+        <div class="trust-list reveal">
+          <div class="card"><span class="num">01</span><h3>Gestión empresarial</h3><p>Más de 14 años dirigiendo operaciones, equipos y negocios reales.</p></div>
+          <div class="card"><span class="num">02</span><h3>Ingeniería full-stack</h3><p>Diseño, desarrollo y despliegue de sistemas web y móviles de punta a punta.</p></div>
+          <div class="card"><span class="num">03</span><h3>Productos propios</h3><p>Plataformas que diseñamos, construimos y operamos nosotros mismos.</p></div>
+          <div class="card"><span class="num">04</span><h3>Experiencia en el Perú</h3><p>Trabajo operativo en distintos sectores, de Lima a Ayacucho y el VRAEM.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SOLUCIONES -->
+    <section id="soluciones">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Soluciones</p>
+          <h2>Soluciones tecnológicas para cada <span class="accent">etapa de tu negocio.</span></h2>
+          <p class="lead">Desde digitalizar una operación hasta desarrollar una plataforma empresarial completa, diseñamos soluciones adaptadas a tus objetivos.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card solution reveal">
+            <span class="num">01 · Digitalizamos</span>
+            <h3>Sistemas empresariales ERP y CRM</h3>
+            <p>Centraliza operaciones, inventarios, ventas, clientes y procesos administrativos.</p>
+            <div class="caps"><span>ERP</span><span>CRM</span><span>POS</span><span>Inventarios</span><span>Reportes y dashboards</span></div>
+            <a href="#contacto" class="link-arrow" data-solucion="Sistemas ERP / CRM">Solicitar evaluación →</a>
+          </article>
+          <article class="card solution reveal">
+            <span class="num">02 · Digitalizamos</span>
+            <h3>Desarrollo de software a medida</h3>
+            <p>Creamos sistemas y plataformas adaptados a los procesos específicos de tu empresa.</p>
+            <div class="caps"><span>Sistemas web</span><span>APIs</span><span>Integraciones</span><span>Plataformas empresariales</span></div>
+            <a href="#contacto" class="link-arrow" data-solucion="Software a medida">Solicitar evaluación →</a>
+          </article>
+          <article class="card solution reveal">
+            <span class="num">03 · Digitalizamos</span>
+            <h3>Aplicaciones móviles</h3>
+            <p>Conecta con tus clientes y digitaliza operaciones desde dispositivos móviles.</p>
+            <div class="caps"><span>iOS</span><span>Android</span><span>Multiplataforma</span><span>React Native</span></div>
+            <a href="#contacto" class="link-arrow" data-solucion="Aplicación móvil">Solicitar evaluación →</a>
+          </article>
+          <article class="card solution reveal">
+            <span class="num">04 · Automatizamos</span>
+            <h3>Inteligencia artificial y automatización</h3>
+            <p>Automatiza tareas, atiende clientes y conecta tus herramientas empresariales.</p>
+            <div class="caps"><span>Agentes IA</span><span>WhatsApp</span><span>Automatización de procesos</span><span>Workflows</span><span>Integraciones</span></div>
+            <a href="#contacto" class="link-arrow" data-solucion="IA y automatización">Solicitar evaluación →</a>
+          </article>
+          <article class="card solution reveal">
+            <span class="num">05 · Digitalizamos</span>
+            <h3>E-commerce y plataformas digitales</h3>
+            <p>Desarrollamos canales de venta digital y plataformas para conectar empresas con clientes.</p>
+            <div class="caps"><span>Tiendas virtuales</span><span>Marketplaces</span><span>Catálogos</span><span>Integración de pagos</span></div>
+            <a href="#contacto" class="link-arrow" data-solucion="E-commerce">Solicitar evaluación →</a>
+          </article>
+          <article class="card solution reveal">
+            <span class="num">06 · Transformamos</span>
+            <h3>Consultoría y transformación digital</h3>
+            <p>Identificamos oportunidades, evaluamos herramientas y diseñamos una hoja de ruta tecnológica.</p>
+            <div class="caps"><span>Diagnóstico</span><span>Arquitectura</span><span>Estrategia</span><span>Implementación</span></div>
+            <a href="#contacto" class="link-arrow" data-solucion="Consultoría / transformación digital">Solicitar evaluación →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INDUSTRIAS -->
+    <section class="section-alt" id="industrias">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Industrias</p>
+          <h2>Entendemos cómo funciona <span class="accent">tu negocio.</span></h2>
+        </div>
+        <div class="industries">
+          <div class="card industry reveal"><span class="num">01</span><h3>Retail y comercio</h3><p>Inventarios, ventas, ERP, CRM y e-commerce.</p></div>
+          <div class="card industry reveal"><span class="num">02</span><h3>Restaurantes</h3><p>Pedidos, cocina, caja, reservas y delivery.</p></div>
+          <div class="card industry reveal"><span class="num">03</span><h3>Servicios y operaciones</h3><p>Clientes, turnos, pagos y control operativo.</p></div>
+          <div class="card industry reveal"><span class="num">04</span><h3>Turismo</h3><p>Reservas, mapas, destinos y plataformas digitales.</p></div>
+          <div class="card industry reveal"><span class="num">05</span><h3>Empresas e instituciones</h3><p>Sistemas a medida, integraciones y transformación digital.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROYECTOS -->
+    <section id="proyectos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Proyectos</p>
+          <h2>Tecnología aplicada a <span class="accent">proyectos reales.</span></h2>
+          <p class="lead">Desarrollamos productos digitales propios y soluciones tecnológicas para diferentes industrias. Conoce lo que podemos construir contigo.</p>
+          <p class="plans-note"><strong>Planes mensuales y anuales</strong> disponibles para nuestros productos. Solicita una demo y te asesoramos.</p>
+        </div>
+        <div class="projects">
+
+          <article class="card project reveal">
+            <div class="project-media"><img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/ExploraPeru_llnxd7.png" alt="Explora Perú, plataforma de turismo con mapas interactivos" loading="lazy" width="800" height="450" /></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat">Turismo digital · iOS · Android · Web</span><span class="status status-live">Producto operativo</span></div>
+              <h3>Explora Perú</h3>
+              <p class="project-tagline">Tu guía interactiva del Perú profundo</p>
+              <p>Plataforma de turismo con mapas interactivos y contenido sobre el patrimonio cultural y natural del Perú, desarrollada en React Native con Google Maps API.</p>
+              <ul class="features"><li>79+ destinos locales destacados</li><li>Mapas offline</li><li>Multilenguaje</li><li>Disponible en Google Play</li></ul>
+              <div class="project-actions"><a href="https://www.exploraperu.travel/" class="btn btn-outline" target="_blank" rel="noopener">Explorar plataforma →</a></div>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project-media"><img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/LivingAndesStore_evsz55.png" alt="Living Andes Store, tienda en línea de productos naturales peruanos" loading="lazy" width="800" height="450" /></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat">E-commerce · Web</span><span class="status status-live">Producto operativo</span></div>
+              <h3>Living Andes Store</h3>
+              <p class="project-tagline">Lo mejor de los Andes para el mundo</p>
+              <p>Tienda en línea de productos naturales y artesanales del Perú: café, cacao y productos premium de las regiones andinas y amazónicas.</p>
+              <ul class="features"><li>Catálogo y pagos en línea</li><li>Envíos nacionales</li><li>SEO optimizado</li></ul>
+              <div class="project-actions"><a href="https://www.livingandesstore.com/pe" class="btn btn-outline" target="_blank" rel="noopener">Visitar tienda →</a></div>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project-media"><img src="https://res.cloudinary.com/peruviansoftwaresolutions/image/upload/v1774377434/ADmintienda_gm1uwd.png" alt="ZapatosPOS, panel de inventario y punto de venta para tiendas de calzado" loading="lazy" width="800" height="450" /></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat">Retail y punto de venta · Web</span><span class="status status-live">Producto operativo</span></div>
+              <h3>ZapatosPOS</h3>
+              <p class="project-tagline">Control total para tu tienda de calzado</p>
+              <p>Plataforma web para tiendas de calzado: inventario por talla y modelo, punto de venta, historial de clientes y reportes de ventas desde cualquier dispositivo.</p>
+              <ul class="features"><li>Stock por tallas</li><li>Punto de venta</li><li>Historial de clientes</li><li>Reportes</li></ul>
+              <div class="project-actions">
+                <a href="https://wa.me/51921451334?text=Hola%2C%20vengo%20de%20su%20web.%20Quisiera%20una%20demo%20de%20ZapatosPOS." class="btn btn-primary" target="_blank" rel="noopener">Solicitar demo</a>
+                <a href="https://www.admintienda.store/" class="btn btn-outline" target="_blank" rel="noopener">Ver sitio →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project-media"><span class="no-img">Capturas próximamente</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat">Gestión de restaurantes · iOS · Android</span><span class="status status-dev">En desarrollo</span></div>
+              <h3>RestaurantOS</h3>
+              <p class="project-tagline">Del pedido a la cocina, en tiempo real</p>
+              <p>Sistema de operaciones para restaurantes con sincronización en tiempo real entre meseros y pantallas de cocina. Gestión de mesas, pedidos, caja e inventario desde una sola app.</p>
+              <ul class="features"><li>Tiempo real</li><li>Multi-dispositivo</li><li>Gestión de caja</li></ul>
+              <div class="project-actions"><a href="https://wa.me/51921451334?text=Hola%2C%20vengo%20de%20su%20web.%20Quisiera%20una%20demo%20de%20RestaurantOS." class="btn btn-primary" target="_blank" rel="noopener">Solicitar demo</a></div>
+            </div>
+          </article>
+
+          <!-- TODO: confirmar estado de ParkWash Manager y agregar capturas propias (antes reutilizaba la imagen y el enlace de ZapatosPOS). -->
+          <article class="card project reveal">
+            <div class="project-media"><span class="no-img">Capturas próximamente</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat">Gestión operativa · Web y móvil</span></div>
+              <h3>ParkWash Manager</h3>
+              <p class="project-tagline">Gestión para cocheras y lavaderos</p>
+              <p>Sistema para estacionamientos y carwash: entrada y salida de vehículos, turnos de lavado, cobros, historial por placa, reportes diarios y gestión del personal.</p>
+              <ul class="features"><li>Control por placa</li><li>Turnos de lavado</li><li>Cobros y caja</li><li>Reportes diarios</li></ul>
+              <div class="project-actions"><a href="https://wa.me/51921451334?text=Hola%2C%20vengo%20de%20su%20web.%20Quisiera%20una%20demo%20de%20ParkWash%20Manager." class="btn btn-primary" target="_blank" rel="noopener">Solicitar demo</a></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. METODOLOGÍA -->
+    <section class="section-alt" id="metodologia">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Cómo trabajamos</p>
+          <h2>De una necesidad a una <span class="accent">solución tecnológica.</span></h2>
+        </div>
+        <ol class="steps reveal">
+          <li class="step"><h3>Diagnóstico</h3><p>Comprendemos el negocio, los procesos y los objetivos.</p></li>
+          <li class="step"><h3>Diseño de solución</h3><p>Definimos funcionalidades, alcance, arquitectura y presupuesto.</p></li>
+          <li class="step"><h3>Desarrollo</h3><p>Construimos y validamos progresivamente la solución.</p></li>
+          <li class="step"><h3>Implementación</h3><p>Desplegamos, configuramos servicios y acompañamos la puesta en marcha.</p></li>
+          <li class="step"><h3>Soporte y evolución</h3><p>Brindamos soporte y proponemos mejoras continuas.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7. NOSOTROS Y FUNDADOR -->
+    <section id="nosotros">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">Nosotros</p>
+          <h2>Tecnología que <span class="accent">entiende el terreno.</span></h2>
+          <p>Andes Tech Lab nace de la combinación entre experiencia empresarial e ingeniería de software. Creemos que la tecnología debe responder a problemas reales, ser accesible y generar valor para quienes la implementan.</p>
+          <p>Desde Lima, con presencia en Ayacucho y el VRAEM, desarrollamos soluciones digitales para empresas, emprendimientos e instituciones que buscan evolucionar mediante la innovación.</p>
+          <span class="location">📍 Lima · Ayacucho · VRAEM — atención remota en todo el Perú</span>
+        </div>
+        <div class="card founder reveal">
+          <!-- TODO: reemplazar las iniciales por la fotografía profesional del fundador -->
+          <div class="founder-photo" aria-hidden="true">PG</div>
+          <div>
+            <h3 class="founder-name">Pablo Guzmán</h3>
+            <p class="founder-role">Founder &amp; Tech Lead</p>
+            <p>Combino 14 años de experiencia ejecutiva en gestión empresarial y agronegocios con experiencia práctica en ingeniería de software y desarrollo de productos digitales.</p>
+            <p>Mi enfoque es conectar la estrategia empresarial con soluciones tecnológicas que puedan implementarse, utilizarse y generar valor.</p>
+            <div class="credentials">
+              <div class="credential"><strong>Experiencia ejecutiva</strong>14 años como Gerente General en agroindustria (café y cacao del VRAEM)</div>
+              <div class="credential"><strong>Ingeniería de software</strong>Full-stack: React Native, Node.js, NestJS y Next.js</div>
+              <div class="credential"><strong>Productos digitales</strong>Turismo, e-commerce, retail y gestión operativa</div>
+              <div class="credential"><strong>Proyectos en territorio</strong>Conectividad Starlink y energía solar en zonas rurales</div>
+            </div>
+            <div class="founder-links">
+              <!-- TODO: agregar el LinkedIn personal del fundador -->
+              <a href="https://www.linkedin.com/company/andestechlab" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn · Andes Tech Lab</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTUDIOS CONTABLES (vertical; pasará a /soluciones/estudios-contables/) -->
+    <section class="section-alt" id="estudios-contables" style="padding-top: clamp(3rem,6vw,4.5rem); padding-bottom: clamp(3rem,6vw,4.5rem);">
+      <div class="container vertical-band reveal">
+        <div>
+          <p class="eyebrow">Para estudios contables</p>
+          <h2>Software e IA para <span class="accent">estudios contables.</span></h2>
+          <p class="lead">Ordena a tus clientes con sistemas de ventas que entregan reportes limpios, y automatiza consultas repetitivas con chatbots para tu estudio. También trabajamos con alianzas y referidos.</p>
+          <div style="margin-top:1.5rem;"><a href="#contacto" class="btn btn-outline" data-solucion="Estudio contable / alianza">Conversemos sobre una alianza →</a></div>
+        </div>
+        <ul>
+          <li>Sistemas de ventas / POS</li>
+          <li>Reportes y procesos administrativos</li>
+          <li>Chatbots con IA</li>
+          <li>Automatización de consultas</li>
+          <li>Alianzas y referidos</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>Lo que nos suelen <span class="accent">preguntar.</span></h2>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item"><summary>¿Cuánto cuesta desarrollar un software a medida?</summary><p>Depende del alcance, las funcionalidades y las integraciones. Primero conversamos sin costo para entender lo que necesitas y luego te enviamos una propuesta con alcance, plazos y presupuesto. Como referencia, un sistema básico puede tomar de 4 a 8 semanas y una app móvil completa de 2 a 4 meses.</p></details>
+          <details class="faq-item"><summary>¿Puedo contratar un ERP o CRM personalizado?</summary><p>Sí. Podemos adaptar un sistema a tus procesos o desarrollarlo desde cero, según lo que tenga más sentido para tu operación. Lo definimos en el diagnóstico.</p></details>
+          <details class="faq-item"><summary>¿Trabajan con pequeñas empresas?</summary><p>Sí. Trabajamos con pequeñas, medianas y grandes empresas, y proponemos soluciones acordes al tamaño y la etapa de cada negocio.</p></details>
+          <details class="faq-item"><summary>¿Puedo solicitar una demostración?</summary><p>Sí. Explora Perú y Living Andes Store se pueden visitar directamente. Para nuestros sistemas de gestión, escríbenos por WhatsApp y coordinamos una demo.</p></details>
+          <details class="faq-item"><summary>¿Quién es propietario del software desarrollado?</summary><p>Depende del tipo de servicio. En un desarrollo a medida y en una suscripción a un producto propio las condiciones son distintas; las dejamos claras por escrito en la propuesta antes de empezar.</p></details>
+          <details class="faq-item"><summary>¿Qué sucede después de implementar el sistema?</summary><p>Acompañamos la puesta en marcha, capacitamos a tu equipo y atendemos los ajustes iniciales. Luego podemos seguir evolucionando la solución según tus necesidades.</p></details>
+          <details class="faq-item"><summary>¿Ofrecen soporte y mantenimiento?</summary><p>Sí. Nuestros proyectos incluyen un periodo de soporte posterior al lanzamiento, y ofrecemos planes de mantenimiento para actualizaciones y mejoras continuas.</p></details>
+          <details class="faq-item"><summary>¿Pueden integrar sistemas existentes?</summary><p>En muchos casos sí, mediante APIs o integraciones con las herramientas que ya usas. Lo evaluamos en el diagnóstico según la tecnología de cada sistema.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACTO -->
+    <section class="section-alt" id="contacto">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>¿Qué oportunidad podemos <span class="accent">desarrollar juntos?</span></h2>
+          <p class="lead">Cuéntanos qué necesita tu empresa. Evaluaremos tu requerimiento y te ayudaremos a identificar la solución tecnológica más adecuada.</p>
+        </div>
+        <div class="contact-grid">
+          <form class="card form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="f-nombre">Nombre</label>
+                <input class="input" id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="e-nombre" />
+                <span class="field-error" id="e-nombre" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="f-empresa">Empresa <span class="opt">(opcional)</span></label>
+                <input class="input" id="f-empresa" name="empresa" type="text" autocomplete="organization" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="f-contacto">Correo o WhatsApp</label>
+                <input class="input" id="f-contacto" name="contacto" type="text" autocomplete="email" placeholder="nombre@empresa.com o 9XX XXX XXX" required aria-describedby="e-contacto" />
+                <span class="field-error" id="e-contacto" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="f-solucion">Tipo de solución</label>
+                <select class="input" id="f-solucion" name="solucion">
+                  <option>Aún no lo sé</option>
+                  <option>Sistemas ERP / CRM</option>
+                  <option>Software a medida</option>
+                  <option>Aplicación móvil</option>
+                  <option>IA y automatización</option>
+                  <option>E-commerce</option>
+                  <option>Consultoría / transformación digital</option>
+                  <option>Demo de un producto</option>
+                  <option>Estudio contable / alianza</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-mensaje">Cuéntanos sobre tu proyecto</label>
+              <textarea class="input" id="f-mensaje" name="mensaje" placeholder="Ej.: Necesito controlar inventario y ventas de dos tiendas…" required aria-describedby="e-mensaje"></textarea>
+              <span class="field-error" id="e-mensaje" aria-live="polite"></span>
+            </div>
+            <p class="privacy">Al enviar, se abrirá WhatsApp con tu mensaje listo para que lo envíes. Usaremos tus datos solo para responder tu consulta, conforme a la Ley N.° 29733 de Protección de Datos Personales.</p>
+            <button type="submit" class="btn btn-wsp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Solicitar cotización por WhatsApp
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="card contact-side reveal">
+            <h3>¿Prefieres escribirnos directo?</h3>
+            <p>Respondemos por WhatsApp normalmente en menos de 24 horas.</p>
+            <a href="https://wa.me/51921451334?text=Hola%20Andes%20Tech%20Lab%2C%20les%20escribo%20desde%20su%20web.%20Quisiera%20conversar%20sobre%20un%20proyecto." class="btn btn-wsp" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+            <a href="https://www.linkedin.com/company/andestechlab" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
+            <dl class="contact-facts">
+              <div><dt>WhatsApp</dt><dd>+51 921 451 334</dd></div>
+              <div><dt>Sede</dt><dd>Lima, Perú</dd></div>
+              <div><dt>Presencia</dt><dd>Ayacucho · VRAEM</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
   <footer>
-    <div class="footer-brand">
-      <span class="name">Andes Tech Lab</span>
-      <span class="entity">Lima, Perú</span>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">Andes Tech Lab</div>
+        <div class="footer-tag">Digitalizamos. Automatizamos. Transformamos.</div>
+      </div>
+      <nav class="footer-links" aria-label="Pie de página">
+        <a href="#soluciones">Soluciones</a><a href="#industrias">Industrias</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Nosotros</a><a href="#faq">FAQ</a><a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer-copy">© <span id="year">2026</span> Andes Tech Lab · Lima, Perú</div>
     </div>
-    <div class="footer-links">
-      <a href="#forwhom">¿Para quién?</a><a href="#about">Nosotros</a>
-      <a href="#products">Productos</a><a href="#services">Servicios</a>
-      <a href="#founder">Fundador</a><a href="#faq">FAQ</a><a href="#contact">Contacto</a>
-    </div>
-    <div class="footer-social">
-      <a href="https://www.linkedin.com/company/andestechlab" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-      </a>
-      <a href="https://wa.me/51921451334" target="_blank" rel="noopener" aria-label="WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-      </a>
-    </div>
-    <div class="footer-right">© 2025 Andes Tech Lab<br>Todos los derechos reservados.</div>
   </footer>
 
   <script>
-    const reveals = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          setTimeout(() => entry.target.classList.add('visible'), 80 * (entry.target.dataset.delay || 0));
-          observer.unobserve(entry.target);
-        }
+    (function () {
+      var WSP_NUMBER = '51921451334';
+
+      // Menú móvil
+      var toggle = document.querySelector('.nav-toggle');
+      var links = document.getElementById('nav-links');
+      function setMenu(open) {
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+        links.classList.toggle('open', open);
+      }
+      toggle.addEventListener('click', function () { setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
+      links.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+      // Botones que preseleccionan el tipo de solución en el formulario
+      var select = document.getElementById('f-solucion');
+      document.querySelectorAll('[data-solucion]').forEach(function (el) {
+        el.addEventListener('click', function () { select.value = el.getAttribute('data-solucion'); });
       });
-    }, { threshold: 0.08 });
-    reveals.forEach((el, i) => { el.dataset.delay = i % 4; observer.observe(el); });
-    document.querySelectorAll('.products-grid .product-card, .services-grid .service-item, .about-pillars .pillar, .forwhom-grid .forwhom-card').forEach((el, i) => {
-      el.style.transitionDelay = `${i * 0.07}s`;
-    });
+
+      // Formulario -> WhatsApp
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('form-status');
+      var rules = [
+        { id: 'f-nombre', err: 'e-nombre', msg: 'Escribe tu nombre.' },
+        { id: 'f-contacto', err: 'e-contacto', msg: 'Indica un correo o número de WhatsApp para responderte.' },
+        { id: 'f-mensaje', err: 'e-mensaje', msg: 'Cuéntanos brevemente qué necesitas.' }
+      ];
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var firstInvalid = null;
+        rules.forEach(function (r) {
+          var input = document.getElementById(r.id);
+          var ok = input.value.trim().length > 0;
+          input.setAttribute('aria-invalid', String(!ok));
+          document.getElementById(r.err).textContent = ok ? '' : r.msg;
+          if (!ok && !firstInvalid) firstInvalid = input;
+        });
+        if (firstInvalid) { firstInvalid.focus(); status.textContent = ''; return; }
+
+        var d = new FormData(form);
+        var lines = ['Hola Andes Tech Lab, les escribo desde su web.', '', 'Nombre: ' + d.get('nombre').trim()];
+        if (d.get('empresa').trim()) lines.push('Empresa: ' + d.get('empresa').trim());
+        lines.push('Contacto: ' + d.get('contacto').trim());
+        lines.push('Solución: ' + d.get('solucion'));
+        lines.push('', 'Proyecto: ' + d.get('mensaje').trim());
+        var url = 'https://wa.me/' + WSP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+
+        window.open(url, '_blank', 'noopener');
+        status.innerHTML = 'Abrimos WhatsApp con tu mensaje listo: solo presiona “Enviar”. ¿No se abrió? <a href="' + url + '" target="_blank" rel="noopener">Haz clic aquí</a>.';
+      });
+
+      // Animación de aparición
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
   </script>
 </body>
 </html>
